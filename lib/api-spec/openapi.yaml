@@ -10,7 +10,33 @@ servers:
 tags:
   - name: health
     description: Health operations
+  - name: leads
+    description: Contact form leads
 paths:
+  /leads:
+    post:
+      operationId: createLead
+      tags: [leads]
+      summary: Submit a contact/quote request
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/LeadInput"
+      responses:
+        "201":
+          description: Created
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Lead"
+        "400":
+          description: Invalid input
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorMessage"
   /healthz:
     get:
       operationId: healthCheck
@@ -33,4 +59,29 @@ components:
           type: string
       required:
         - status
+    LeadInput:
+      type: object
+      required: [firstName, lastName, phone, email, message]
+      properties:
+        firstName: { type: string, minLength: 1 }
+        lastName: { type: string, minLength: 1 }
+        phone: { type: string, minLength: 1 }
+        email: { type: string, minLength: 3 }
+        message: { type: string, minLength: 1 }
+    Lead:
+      type: object
+      required: [id, firstName, lastName, phone, email, message, createdAt]
+      properties:
+        id: { type: integer }
+        firstName: { type: string }
+        lastName: { type: string }
+        phone: { type: string }
+        email: { type: string }
+        message: { type: string }
+        createdAt: { type: string }
+    ErrorMessage:
+      type: object
+      required: [error]
+      properties:
+        error: { type: string }
 

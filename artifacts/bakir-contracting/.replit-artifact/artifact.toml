@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "Bakir Contracting"
+version = "1.0.0"
+id = "artifacts/bakir-contracting"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 21844
+
+[services.development]
+run = "pnpm --filter @workspace/bakir-contracting run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/bakir-contracting", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/bakir-contracting/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21844"
+BASE_PATH = "/"

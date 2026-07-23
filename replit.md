@@ -1,6 +1,6 @@
-# [Project name]
+# Bakir Contracting Website
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+Revamped marketing site for Bakir Contracting (Edmonton/Sherwood Park renovation company) with a hero quote-request form that saves leads to the database (`POST /api/leads` → `leads` table). Brand assets in `attached_assets/brand/`; brand palette: #1C75BC, #2EA3F2, #081B33, #F2F2F2; fonts Oswald (headings) + Poppins (body). Frontend at `artifacts/bakir-contracting` (served at `/`).
 
 ## Run & Operate
 
