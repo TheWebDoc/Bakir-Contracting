@@ -11,6 +11,9 @@ import { DrywallTaping } from '@/pages/services/DrywallTaping';
 import { FlooringCarpet } from '@/pages/services/FlooringCarpet';
 import { FinishingCarpentry } from '@/pages/services/FinishingCarpentry';
 import { PaintingCoatings } from '@/pages/services/PaintingCoatings';
+import { Gallery } from '@/pages/Gallery';
+import { Blog } from '@/pages/Blog';
+import { BlogPost } from '@/pages/BlogPost';
 
 const queryClient = new QueryClient();
 
@@ -26,6 +29,9 @@ function Router() {
         <Route path="/services/flooring-carpet" component={FlooringCarpet} />
         <Route path="/services/finishing-carpentry" component={FinishingCarpentry} />
         <Route path="/services/painting-coatings" component={PaintingCoatings} />
+        <Route path="/gallery" component={Gallery} />
+        <Route path="/blog" component={Blog} />
+        <Route path="/blog/:slug" component={BlogPost} />
         <Route component={NotFound} />
       </Switch>
     </Layout>

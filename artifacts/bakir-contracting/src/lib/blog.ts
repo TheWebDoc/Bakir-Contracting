@@ -1,0 +1,29 @@
+import postsData from "@/content/blog-posts.json";
+
+export interface BlogPost {
+  slug: string;
+  title: string;
+  date: string;
+  isoDate: string;
+  category: string;
+  categories: string[];
+  hero: string | null;
+  excerpt: string;
+  body: string;
+}
+
+const IMG_BASE = `${import.meta.env.BASE_URL}blog-images`;
+
+export function resolveImg(path: string | null): string | undefined {
+  if (!path) return undefined;
+  return path.replace("__BLOG_IMG__", IMG_BASE);
+}
+
+export const blogPosts: BlogPost[] = (postsData as BlogPost[]).map((p) => ({
+  ...p,
+  body: p.body.split("__BLOG_IMG__").join(IMG_BASE),
+}));
+
+export function getPost(slug: string): BlogPost | undefined {
+  return blogPosts.find((p) => p.slug === slug);
+}

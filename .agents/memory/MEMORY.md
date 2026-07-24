@@ -1,0 +1,1 @@
+- [Scraping bakircontracting.com](bakircontracting-scraping.md) — Cloudflare blocks curl/HTML fetch; use webFetch for text, browser-header fetch for wp-content images (served as webp).

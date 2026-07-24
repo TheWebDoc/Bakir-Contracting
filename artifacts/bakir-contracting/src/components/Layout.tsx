@@ -104,6 +104,8 @@ export function Layout({ children }: { children: React.ReactNode }) {
                 </DropdownMenuItem>
               </DropdownMenuContent>
             </DropdownMenu>
+            <Link href="/gallery" className="hover:text-primary transition-colors">Gallery</Link>
+            <Link href="/blog" className="hover:text-primary transition-colors">Blog</Link>
             <a href={`${import.meta.env.BASE_URL}#process`} className="hover:text-primary transition-colors">Process</a>
             <a href={`${import.meta.env.BASE_URL}#story`} className="hover:text-primary transition-colors">Our Story</a>
             <a href={`${import.meta.env.BASE_URL}#reviews`} className="hover:text-primary transition-colors">Reviews</a>
@@ -131,6 +133,10 @@ export function Layout({ children }: { children: React.ReactNode }) {
             <p className="text-gray-400 text-sm leading-relaxed max-w-sm">
               Edmonton's trusted choice for premium residential renovations. We deliver flawless craftsmanship with an uncompromising attention to detail.
             </p>
+            <ul className="space-y-3 text-sm text-gray-400">
+              <li><Link href="/gallery" className="hover:text-primary transition-colors">Gallery</Link></li>
+              <li><Link href="/blog" className="hover:text-primary transition-colors">Blog</Link></li>
+            </ul>
           </div>
           
           <div>
