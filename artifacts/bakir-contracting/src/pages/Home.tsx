@@ -1,9 +1,9 @@
+import { useEffect } from "react";
 import { QuoteForm } from "@/components/QuoteForm";
 import { Button } from "@/components/ui/button";
-import { CheckCircle2, Star, Quote } from "lucide-react";
+import { CheckCircle2, Star, Quote, Award, Clock, MessageCircle, Sparkles } from "lucide-react";
+import { Link } from "wouter";
 
-// Wait until images exist or use Fallbacks. We'll use the generated paths.
-// If generated images aren't ready, Vite will error. I'll import them inside standard syntax.
 import heroBg from "@assets/generated_images/hero-basement.jpg";
 import serviceFlooring from "@assets/generated_images/service-flooring.jpg";
 import serviceShower from "@assets/generated_images/service-shower.jpg";
@@ -11,6 +11,13 @@ import serviceKitchen from "@assets/generated_images/service-kitchen.jpg";
 import serviceCarpentry from "@assets/generated_images/service-carpentry.jpg";
 
 export function Home() {
+  useEffect(() => {
+    document.title = "Bakir Contracting | Premium Renovations in Edmonton & Sherwood Park";
+    if (!window.location.hash) {
+      window.scrollTo(0, 0);
+    }
+  }, []);
+
   return (
     <div className="w-full flex flex-col">
       {/* HERO SECTION */}
@@ -95,41 +102,197 @@ export function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             <ServiceCard 
-              image={serviceFlooring}
-              title="Flooring Installation"
-              description="Flawless installation of laminate, luxury vinyl plank (LVP), and hardwood flooring. Precision cuts and seamless transitions."
+              image={heroBg}
+              title="General Contracting"
+              description="Turn unused space into a stunning living area. Complete framing, drywall, flooring, and finishing for a seamless extension of your home."
+              link="/services/general-contracting"
+            />
+            <ServiceCard 
+              image={serviceKitchen}
+              title="Countertops & Backsplashes"
+              description="Stunning quartz, granite, and tile installations. Premium materials with flawless execution for kitchens and bathrooms."
+              link="/services/countertops-backsplashes"
             />
             <ServiceCard 
               image={serviceShower}
-              title="Custom Tile & Showers"
+              title="Bathroom Renovations"
               description="Luxury custom tile showers, backsplashes, and floors. Impeccable grout lines, waterproofing, and high-end finishes."
-            />
-            <ServiceCard 
-              image={serviceCarpentry}
-              title="Finishing Carpentry"
-              description="Crown molding, wainscoting, baseboards, and custom trim work. The meticulous details that elevate a home from standard to luxury."
-            />
-            <ServiceCard 
-              image={heroBg}
-              title="Basement Finishing"
-              description="Turn unused space into a stunning living area. Complete framing, drywall, flooring, and finishing for a seamless extension of your home."
+              link="/services/bathroom-renovations"
             />
             <ServiceCard 
               image={serviceKitchen}
               title="Drywall & Taping"
               description="Smooth, perfect walls ready for paint. Expert boarding, taping, mudding, and sanding with an eye for absolute perfection."
+              link="/services/drywall-taping"
+            />
+            <ServiceCard 
+              image={serviceFlooring}
+              title="Flooring & Carpet"
+              description="Flawless installation of laminate, luxury vinyl plank (LVP), tile, and carpet. Precision cuts and seamless transitions."
+              link="/services/flooring-carpet"
+            />
+            <ServiceCard 
+              image={serviceCarpentry}
+              title="Finishing Carpentry"
+              description="Crown molding, wainscoting, baseboards, and custom trim work. The meticulous details that elevate a home from standard to luxury."
+              link="/services/finishing-carpentry"
             />
             <ServiceCard 
               image={serviceKitchen}
-              title="Interior/Exterior Painting"
+              title="Painting & Coatings"
               description="Crisp lines, even coverage, and premium paints. We breathe new life into cabinets, walls, and exteriors with professional application."
+              link="/services/painting-coatings"
             />
           </div>
         </div>
       </section>
 
+      {/* OUR PROCESS SECTION */}
+      <section className="py-24 bg-background" id="process">
+        <div className="container mx-auto px-6">
+          <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
+            <h4 className="text-primary font-display tracking-widest uppercase font-medium">Our Process</h4>
+            <h2 className="text-4xl md:text-5xl font-display font-semibold text-foreground">
+              TRANSPARENT AND EASY-TO-FOLLOW
+            </h2>
+            <p className="text-muted-foreground text-lg">
+              We strive to make this process as simple as possible for the customer, and understand the importance of guiding and ensuring participation of our clients from start to finish. We value <strong>transparancy</strong> and maintaining an open <strong>communication</strong>. Our step by step ensures customers are always informed each step of the way, and that necessary details are gathered to ensure a <strong>smooth</strong> process.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+            <ProcessStep 
+              number="01"
+              title="THE ESTIMATE"
+              subtitle="Clear, Detailed, and Comprehensive"
+              icon={<MessageCircle className="h-8 w-8" />}
+              description="The first step in our process is the initial walk-through. We take the time to understand exactly what needs to be done, addressing any special considerations you may have. During this step, we'll also discuss your colour and design ideas, the prep work required on your end, and the overall timeline for your project."
+              details="We'll measure your space, evaluate the current condition of the surfaces, and provide you with multiple quote options to help you choose the best fit for your needs. Depending on the scope of the work, the estimate may be provided on the spot or sent to you via email shortly after the walk-through."
+            />
+            
+            <ProcessStep 
+              number="02"
+              title="THE CONFIRMATION"
+              subtitle="Finalizing Details for a Smooth Start"
+              icon={<CheckCircle2 className="h-8 w-8" />}
+              description="Once you approve the quote, we'll schedule a follow-up call to review all the details and ensure everything is set for the job. During this call, we'll finalize the colours, materials, and timelines, and discuss the work hours that fit your schedule."
+              details="Our goal is to have a clear, agreed-upon plan before any work begins, ensuring there are no surprises along the way."
+            />
+            
+            <ProcessStep 
+              number="03"
+              title="THE JOB"
+              subtitle="Seamless Execution with Ongoing Communication"
+              icon={<Clock className="h-8 w-8" />}
+              description="Once the project kicks off, we maintain open communication throughout. A project manager will be your primary point of contact, keeping you updated on the progress, answering questions, and addressing any concerns."
+              details="We make sure that all contractors and employees have access to your shared contact info, so they can communicate directly with you regarding their daily arrivals, work schedules, and any updates throughout the day. We encourage you to voice any concerns or questions at any point during the project. The more communication we have, the smoother the process will be."
+            />
+            
+            <ProcessStep 
+              number="04"
+              title="FINAL TOUCHES"
+              subtitle="Quality Control and Clean-Up"
+              icon={<Sparkles className="h-8 w-8" />}
+              description="At the end of every job, we allocate time for final touch-ups and clean-up to ensure everything is in perfect condition. Our team will walk through your project with you, marking any deficiencies with green tape and addressing any concerns before completing the final touches."
+              details="We take pride in delivering top-notch results, so we make sure everything meets your expectations."
+            />
+          </div>
+
+          <div className="bg-white p-8 md:p-12 rounded-sm shadow-md max-w-4xl mx-auto mt-16">
+            <h3 className="text-2xl font-display font-semibold text-foreground mb-6 text-center">
+              Why Choose Us?
+            </h3>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              {[
+                { label: "Transparency", desc: "We keep you informed every step of the way, ensuring you know what to expect." },
+                { label: "Clear Communication", desc: "We value your input and encourage open dialogue throughout the process." },
+                { label: "Expert Craftsmanship", desc: "Our experienced team delivers high-quality results that last." },
+                { label: "Timely Completion", desc: "We work efficiently to meet deadlines and minimize disruption to your daily life." },
+                { label: "Customer Satisfaction", desc: "Your happiness is our priority. We ensure you're comfortable and satisfied with the final outcome." }
+              ].map((item, i) => (
+                <div key={i} className="flex items-start gap-3">
+                  <CheckCircle2 className="h-5 w-5 text-primary shrink-0 mt-1" />
+                  <div>
+                    <h4 className="font-semibold text-foreground">{item.label}</h4>
+                    <p className="text-sm text-muted-foreground">{item.desc}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* OUR STORY SECTION */}
+      <section className="py-24 bg-white" id="story">
+        <div className="container mx-auto px-6">
+          <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
+            <h4 className="text-primary font-display tracking-widest uppercase font-medium">Our Story</h4>
+            <h2 className="text-4xl md:text-5xl font-display font-semibold text-foreground">
+              IT ALL STARTED IN 2014
+            </h2>
+          </div>
+
+          <div className="max-w-4xl mx-auto prose prose-lg">
+            <p className="text-muted-foreground leading-relaxed">
+              When fresh high school graduate Tariq Bakir took on a summer job as a painter for a College Pro Franchise in Sherwood Park. After a few months he was promoted as job site manager, and then eventually got offered the role of taking over the franchise at the young age of 18.
+            </p>
+            
+            <p className="text-muted-foreground leading-relaxed mt-6">
+              After 4 hour long interviews and several tests, Tariq was accepted and became the official franchise owner in 2015. Knowing how to paint was only a fraction of what is required, and he underwent several months of coaching, conferences, and training to gain the skills required to run a business. It started with long days of going to school, working a part time job, and then going out door to door handing out fliers. All the money from the part time job went into paying for equipment and marketing, and he vigorously worked to be able to set up the business with a solid team, work booked, and a plan for the summer.
+            </p>
+            
+            <p className="text-muted-foreground leading-relaxed mt-6">
+              Fast forward to 2019, and Tariq and his team had produced nearly $1.5 million in work with an average customer recommendation rating of 93%. He became absolutely immersed in the industry and made some amazing connections as well as bringing on a stellar group of skilled workers and students to be a part of his team.
+            </p>
+
+            <div className="bg-primary/5 p-8 rounded-sm my-8 border-l-4 border-primary">
+              <p className="text-foreground font-medium mb-4">
+                Throughout his College Pro years, Tariq received numerous awards including:
+              </p>
+              <ul className="space-y-2 text-muted-foreground">
+                <li className="flex items-start gap-2">
+                  <Award className="h-5 w-5 text-primary shrink-0 mt-0.5" />
+                  <span>President's Award for revenue and quality (5x)</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <Award className="h-5 w-5 text-primary shrink-0 mt-0.5" />
+                  <span>Diamond Award for being in the top 10% franchise wide</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <Award className="h-5 w-5 text-primary shrink-0 mt-0.5" />
+                  <span>Personal Development Award</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <Award className="h-5 w-5 text-primary shrink-0 mt-0.5" />
+                  <span>"Grinder" of the Year Award</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <Award className="h-5 w-5 text-primary shrink-0 mt-0.5" />
+                  <span>Enactus Provincial Student Entrepreneur Champion Award</span>
+                </li>
+              </ul>
+            </div>
+
+            <p className="text-muted-foreground leading-relaxed">
+              In his 3rd year, Tariq began learning about and meeting other contractors in different trades such as drywalling, flooring, and finishing carpentry. Through these networks he would team up with other speciality trades to collaborate on projects together. One of his clients was looking to paint, as well as change trim and flooring in their home, but were quite overwhelmed and nervous about the process of lining up the trades and making a schedule. Tariq offered to take on the role as a GC, and took care of lining up trades, arranging the schedule in them most efficient and least invasive way, and providing the service with top notch quality and a reasonable price. It was after this job that Tariq realized the mutually beneficial process of having a General Contractor take care of projects, and decided he would begin expanding his services. Through this, Tariq can control the schedule so there are no delays and miscommunications among the various trades, and take a huge load off of the client.
+            </p>
+
+            <p className="text-muted-foreground leading-relaxed mt-6">
+              Since 2015 and the inception of Bakir Contracting, Tariq has successfully serviced hundreds of client's renovations and has continually grown his level of expertise, quality, and team. The learning never stops, and Tariq strives to continue his path of excellence and mastery of the trade. We would love you to be part of our journey, and help achieve the home of your dreams without dedicated team and earnest strive for greatness. We care about each project, and appreciate each client as part of our story.
+            </p>
+
+            <div className="bg-foreground text-white p-8 rounded-sm mt-12 text-center">
+              <p className="text-lg leading-relaxed">
+                <strong className="text-primary">Bakir Contracting</strong> is Tariq's next venture, with the vision to provide quality service and workmanship, emphasizing relationship building and communication. Since 2017, we have been dedicated to delivering exceptional results, and we would be honored to collaborate on your next project!
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* REVIEWS SECTION */}
-      <section className="py-24 bg-white" id="reviews">
+      <section className="py-24 bg-background" id="reviews">
         <div className="container mx-auto px-6">
           <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
             <h4 className="text-primary font-display tracking-widest uppercase font-medium">Client Testimonials</h4>
@@ -186,7 +349,7 @@ export function Home() {
   );
 }
 
-function ServiceCard({ image, title, description }: { image: string, title: string, description: string }) {
+function ServiceCard({ image, title, description, link }: { image: string, title: string, description: string, link: string }) {
   return (
     <div className="group relative overflow-hidden rounded-sm bg-white border border-border shadow-sm hover:shadow-md transition-all duration-300 flex flex-col h-full">
       <div className="aspect-[4/3] overflow-hidden">
@@ -200,11 +363,41 @@ function ServiceCard({ image, title, description }: { image: string, title: stri
         <h3 className="text-xl font-display font-semibold text-foreground mb-3">{title}</h3>
         <p className="text-muted-foreground leading-relaxed text-sm">{description}</p>
         <div className="mt-auto pt-6">
-          <a href="#quote" className="text-primary font-display uppercase tracking-widest text-sm font-medium hover:text-foreground transition-colors inline-flex items-center gap-2">
-            Inquire Now <span className="text-lg leading-none transition-transform group-hover:translate-x-1">&rarr;</span>
-          </a>
+          <Link href={link} className="text-primary font-display uppercase tracking-widest text-sm font-medium hover:text-foreground transition-colors inline-flex items-center gap-2">
+            Learn More <span className="text-lg leading-none transition-transform group-hover:translate-x-1">&rarr;</span>
+          </Link>
         </div>
       </div>
+    </div>
+  );
+}
+
+function ProcessStep({ number, title, subtitle, icon, description, details }: { 
+  number: string, 
+  title: string, 
+  subtitle: string, 
+  icon: React.ReactNode,
+  description: string,
+  details: string
+}) {
+  return (
+    <div className="bg-white p-8 rounded-sm shadow-sm border border-border hover:shadow-md transition-shadow">
+      <div className="flex items-start gap-4 mb-4">
+        <div className="flex items-center justify-center h-16 w-16 rounded-sm bg-primary/10 text-primary shrink-0">
+          {icon}
+        </div>
+        <div className="flex-1">
+          <div className="text-sm font-display tracking-widest text-primary font-medium mb-1">{number}.</div>
+          <h3 className="text-xl font-display font-semibold text-foreground mb-1">{title}</h3>
+          <p className="text-sm text-muted-foreground font-medium">{subtitle}</p>
+        </div>
+      </div>
+      <p className="text-muted-foreground text-sm leading-relaxed mb-3">
+        {description}
+      </p>
+      <p className="text-muted-foreground text-sm leading-relaxed">
+        {details}
+      </p>
     </div>
   );
 }

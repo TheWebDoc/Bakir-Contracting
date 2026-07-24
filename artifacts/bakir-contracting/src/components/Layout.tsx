@@ -1,10 +1,16 @@
 import { Link } from "wouter";
-import { Phone, Mail, MapPin } from "lucide-react";
+import { Phone, Mail, MapPin, ChevronDown } from "lucide-react";
 import logo from "@assets/brand/bakir-logo.png";
 import qualityLogo from "@assets/brand/bakir-quality-logo.png";
 import { useScrollY } from "@/hooks/use-scroll-y";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
 
 export function Layout({ children }: { children: React.ReactNode }) {
   const scrollY = useScrollY();
@@ -56,9 +62,51 @@ export function Layout({ children }: { children: React.ReactNode }) {
           </Link>
 
           <nav className="hidden md:flex items-center gap-8 font-display tracking-widest text-sm font-medium uppercase text-foreground">
-            <a href="#services" className="hover:text-primary transition-colors">Services</a>
-            <a href="#reviews" className="hover:text-primary transition-colors">Reviews</a>
-            <a href="#about" className="hover:text-primary transition-colors">About</a>
+            <DropdownMenu>
+              <DropdownMenuTrigger className="flex items-center gap-1 hover:text-primary transition-colors focus:outline-none">
+                Services <ChevronDown className="h-4 w-4" />
+              </DropdownMenuTrigger>
+              <DropdownMenuContent align="start" className="w-64">
+                <DropdownMenuItem asChild>
+                  <Link href="/services/general-contracting" className="w-full cursor-pointer">
+                    General Contracting
+                  </Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild>
+                  <Link href="/services/countertops-backsplashes" className="w-full cursor-pointer">
+                    Countertops & Backsplashes
+                  </Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild>
+                  <Link href="/services/bathroom-renovations" className="w-full cursor-pointer">
+                    Bathroom Renovations
+                  </Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild>
+                  <Link href="/services/drywall-taping" className="w-full cursor-pointer">
+                    Drywall & Taping
+                  </Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild>
+                  <Link href="/services/flooring-carpet" className="w-full cursor-pointer">
+                    Flooring & Carpet
+                  </Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild>
+                  <Link href="/services/finishing-carpentry" className="w-full cursor-pointer">
+                    Finishing Carpentry
+                  </Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild>
+                  <Link href="/services/painting-coatings" className="w-full cursor-pointer">
+                    Painting & Coatings
+                  </Link>
+                </DropdownMenuItem>
+              </DropdownMenuContent>
+            </DropdownMenu>
+            <a href={`${import.meta.env.BASE_URL}#process`} className="hover:text-primary transition-colors">Process</a>
+            <a href={`${import.meta.env.BASE_URL}#story`} className="hover:text-primary transition-colors">Our Story</a>
+            <a href={`${import.meta.env.BASE_URL}#reviews`} className="hover:text-primary transition-colors">Reviews</a>
           </nav>
 
           <div className="flex items-center gap-4">
@@ -88,12 +136,13 @@ export function Layout({ children }: { children: React.ReactNode }) {
           <div>
             <h4 className="font-display text-lg font-medium tracking-widest uppercase mb-6 text-white border-b border-white/10 pb-2">Our Services</h4>
             <ul className="space-y-3 text-sm text-gray-400">
-              <li>Basement Finishing</li>
-              <li>Flooring Installation</li>
-              <li>Custom Tile & Showers</li>
-              <li>Drywall & Taping</li>
-              <li>Finishing Carpentry</li>
-              <li>Interior & Exterior Painting</li>
+              <li><Link href="/services/general-contracting" className="hover:text-primary transition-colors">General Contracting</Link></li>
+              <li><Link href="/services/countertops-backsplashes" className="hover:text-primary transition-colors">Countertops & Backsplashes</Link></li>
+              <li><Link href="/services/bathroom-renovations" className="hover:text-primary transition-colors">Bathroom Renovations</Link></li>
+              <li><Link href="/services/drywall-taping" className="hover:text-primary transition-colors">Drywall & Taping</Link></li>
+              <li><Link href="/services/flooring-carpet" className="hover:text-primary transition-colors">Flooring & Carpet</Link></li>
+              <li><Link href="/services/finishing-carpentry" className="hover:text-primary transition-colors">Finishing Carpentry</Link></li>
+              <li><Link href="/services/painting-coatings" className="hover:text-primary transition-colors">Painting & Coatings</Link></li>
             </ul>
           </div>
 

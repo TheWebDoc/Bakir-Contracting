@@ -4,6 +4,13 @@ import NotFound from '@/pages/not-found';
 import { Home } from '@/pages/Home';
 import { Layout } from '@/components/Layout';
 import { Route, Switch, Router as WouterRouter } from 'wouter';
+import { GeneralContracting } from '@/pages/services/GeneralContracting';
+import { CountertopsBacksplashes } from '@/pages/services/CountertopsBacksplashes';
+import { BathroomRenovations } from '@/pages/services/BathroomRenovations';
+import { DrywallTaping } from '@/pages/services/DrywallTaping';
+import { FlooringCarpet } from '@/pages/services/FlooringCarpet';
+import { FinishingCarpentry } from '@/pages/services/FinishingCarpentry';
+import { PaintingCoatings } from '@/pages/services/PaintingCoatings';
 
 const queryClient = new QueryClient();
 
@@ -12,6 +19,13 @@ function Router() {
     <Layout>
       <Switch>
         <Route path="/" component={Home} />
+        <Route path="/services/general-contracting" component={GeneralContracting} />
+        <Route path="/services/countertops-backsplashes" component={CountertopsBacksplashes} />
+        <Route path="/services/bathroom-renovations" component={BathroomRenovations} />
+        <Route path="/services/drywall-taping" component={DrywallTaping} />
+        <Route path="/services/flooring-carpet" component={FlooringCarpet} />
+        <Route path="/services/finishing-carpentry" component={FinishingCarpentry} />
+        <Route path="/services/painting-coatings" component={PaintingCoatings} />
         <Route component={NotFound} />
       </Switch>
     </Layout>
