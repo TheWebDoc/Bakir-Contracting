@@ -25,7 +25,7 @@ export function PaintingCoatings() {
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
               <Button size="lg" asChild className="w-full sm:w-auto">
-                <a href="#quote">Get Free Quote</a>
+                <a href={`${import.meta.env.BASE_URL}contact`}>Get Free Quote</a>
               </Button>
               <Button size="lg" variant="outline" asChild className="w-full sm:w-auto border-white/20 text-white hover:bg-white/10">
                 <a href="tel:7806555709">

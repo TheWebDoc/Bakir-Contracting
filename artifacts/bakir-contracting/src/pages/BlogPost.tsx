@@ -62,7 +62,7 @@ export function BlogPost() {
                   if (h.startsWith("https://bakircontracting.com")) {
                     // keep internal links on the new site where possible
                     return (
-                      <a href={`${import.meta.env.BASE_URL}#quote`} className="text-primary">
+                      <a href={`${import.meta.env.BASE_URL}contact`} className="text-primary">
                         {children}
                       </a>
                     );

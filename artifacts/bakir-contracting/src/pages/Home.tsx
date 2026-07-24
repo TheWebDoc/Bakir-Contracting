@@ -96,7 +96,7 @@ export function Home() {
               </h2>
             </div>
             <Button asChild variant="outline" size="lg">
-              <a href="#quote">Start Your Project</a>
+              <a href={`${import.meta.env.BASE_URL}contact`}>Start Your Project</a>
             </Button>
           </div>
 
@@ -337,7 +337,7 @@ export function Home() {
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-8">
             <Button size="lg" asChild className="w-full sm:w-auto h-16 px-10 text-lg">
-              <a href="#quote">Request A Quote</a>
+              <a href={`${import.meta.env.BASE_URL}contact`}>Request A Quote</a>
             </Button>
             <Button size="lg" variant="outline" asChild className="w-full sm:w-auto h-16 px-10 text-lg border-white/20 text-white hover:bg-white/10">
               <a href="tel:7806555709">Call (780) 655-5709</a>

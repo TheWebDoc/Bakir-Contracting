@@ -12,6 +12,7 @@ import { FlooringCarpet } from '@/pages/services/FlooringCarpet';
 import { FinishingCarpentry } from '@/pages/services/FinishingCarpentry';
 import { PaintingCoatings } from '@/pages/services/PaintingCoatings';
 import { Gallery } from '@/pages/Gallery';
+import { Contact } from '@/pages/Contact';
 import { Blog } from '@/pages/Blog';
 import { BlogPost } from '@/pages/BlogPost';
 
@@ -30,6 +31,7 @@ function Router() {
         <Route path="/services/finishing-carpentry" component={FinishingCarpentry} />
         <Route path="/services/painting-coatings" component={PaintingCoatings} />
         <Route path="/gallery" component={Gallery} />
+        <Route path="/contact" component={Contact} />
         <Route path="/blog" component={Blog} />
         <Route path="/blog/:slug" component={BlogPost} />
         <Route component={NotFound} />

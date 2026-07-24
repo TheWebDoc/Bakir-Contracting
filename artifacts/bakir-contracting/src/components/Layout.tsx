@@ -1,3 +1,4 @@
+import { useRef, useState } from "react";
 import { Link } from "wouter";
 import { Phone, Mail, MapPin, ChevronDown } from "lucide-react";
 import logo from "@assets/brand/bakir-logo.png";
@@ -15,6 +16,17 @@ import {
 export function Layout({ children }: { children: React.ReactNode }) {
   const scrollY = useScrollY();
   const isScrolled = scrollY > 20;
+  const [servicesOpen, setServicesOpen] = useState(false);
+  const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  const openServices = () => {
+    if (closeTimer.current) clearTimeout(closeTimer.current);
+    setServicesOpen(true);
+  };
+  const closeServices = () => {
+    if (closeTimer.current) clearTimeout(closeTimer.current);
+    closeTimer.current = setTimeout(() => setServicesOpen(false), 150);
+  };
 
   return (
     <div className="flex min-h-screen flex-col bg-background">
@@ -62,46 +74,40 @@ export function Layout({ children }: { children: React.ReactNode }) {
           </Link>
 
           <nav className="hidden md:flex items-center gap-8 font-display tracking-widest text-sm font-medium uppercase text-foreground">
-            <DropdownMenu>
-              <DropdownMenuTrigger className="flex items-center gap-1 hover:text-primary transition-colors focus:outline-none">
+            <DropdownMenu open={servicesOpen} onOpenChange={setServicesOpen} modal={false}>
+              <DropdownMenuTrigger
+                className="flex items-center gap-1 hover:text-primary transition-colors focus:outline-none font-display tracking-widest text-sm font-medium uppercase"
+                onMouseEnter={openServices}
+                onMouseLeave={closeServices}
+              >
                 Services <ChevronDown className="h-4 w-4" />
               </DropdownMenuTrigger>
-              <DropdownMenuContent align="start" className="w-64">
-                <DropdownMenuItem asChild>
-                  <Link href="/services/general-contracting" className="w-full cursor-pointer">
-                    General Contracting
-                  </Link>
-                </DropdownMenuItem>
-                <DropdownMenuItem asChild>
-                  <Link href="/services/countertops-backsplashes" className="w-full cursor-pointer">
-                    Countertops & Backsplashes
-                  </Link>
-                </DropdownMenuItem>
-                <DropdownMenuItem asChild>
-                  <Link href="/services/bathroom-renovations" className="w-full cursor-pointer">
-                    Bathroom Renovations
-                  </Link>
-                </DropdownMenuItem>
-                <DropdownMenuItem asChild>
-                  <Link href="/services/drywall-taping" className="w-full cursor-pointer">
-                    Drywall & Taping
-                  </Link>
-                </DropdownMenuItem>
-                <DropdownMenuItem asChild>
-                  <Link href="/services/flooring-carpet" className="w-full cursor-pointer">
-                    Flooring & Carpet
-                  </Link>
-                </DropdownMenuItem>
-                <DropdownMenuItem asChild>
-                  <Link href="/services/finishing-carpentry" className="w-full cursor-pointer">
-                    Finishing Carpentry
-                  </Link>
-                </DropdownMenuItem>
-                <DropdownMenuItem asChild>
-                  <Link href="/services/painting-coatings" className="w-full cursor-pointer">
-                    Painting & Coatings
-                  </Link>
-                </DropdownMenuItem>
+              <DropdownMenuContent
+                align="start"
+                sideOffset={0}
+                className="w-64"
+                onMouseEnter={openServices}
+                onMouseLeave={closeServices}
+              >
+                {[
+                  ["General Contracting", "/services/general-contracting"],
+                  ["Countertops & Backsplashes", "/services/countertops-backsplashes"],
+                  ["Bathroom Renovations", "/services/bathroom-renovations"],
+                  ["Drywall & Taping", "/services/drywall-taping"],
+                  ["Flooring & Carpet", "/services/flooring-carpet"],
+                  ["Finishing Carpentry", "/services/finishing-carpentry"],
+                  ["Painting & Coatings", "/services/painting-coatings"],
+                ].map(([label, href]) => (
+                  <DropdownMenuItem asChild key={href}>
+                    <Link
+                      href={href}
+                      className="w-full cursor-pointer font-display tracking-widest text-sm font-medium uppercase"
+                      onClick={() => setServicesOpen(false)}
+                    >
+                      {label}
+                    </Link>
+                  </DropdownMenuItem>
+                ))}
               </DropdownMenuContent>
             </DropdownMenu>
             <Link href="/gallery" className="hover:text-primary transition-colors">Gallery</Link>
@@ -116,13 +122,23 @@ export function Layout({ children }: { children: React.ReactNode }) {
               <img src={qualityLogo} alt="Quality Guarantee" className="h-10 w-auto opacity-90" />
             </div>
             <Button asChild size={isScrolled ? "default" : "lg"} className="hidden sm:flex transition-all">
-              <a href="#quote">Request A Quote</a>
+              <Link href="/contact">Request A Quote</Link>
             </Button>
           </div>
         </div>
       </header>
 
       <main className="flex-1">{children}</main>
+
+      {/* Floating Call Button */}
+      <a
+        href="tel:7806555709"
+        aria-label="Call Bakir Contracting at (780) 655-5709"
+        className="fixed bottom-6 right-6 z-50 flex items-center gap-3 rounded-full bg-primary text-white shadow-2xl shadow-primary/40 pl-4 pr-5 py-3.5 hover:scale-105 hover:bg-primary/90 transition-all"
+      >
+        <Phone className="h-5 w-5" />
+        <span className="hidden sm:inline font-display tracking-wider text-sm font-medium">(780) 655-5709</span>
+      </a>
 
       <footer className="bg-foreground text-white py-16">
         <div className="container mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">

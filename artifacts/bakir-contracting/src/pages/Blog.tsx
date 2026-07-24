@@ -25,7 +25,7 @@ export function Blog() {
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
               <Button size="lg" asChild className="w-full sm:w-auto">
-                <a href={`${import.meta.env.BASE_URL}#quote`}>Request Free Quote</a>
+                <a href={`${import.meta.env.BASE_URL}contact`}>Request Free Quote</a>
               </Button>
               <Button
                 size="lg"
