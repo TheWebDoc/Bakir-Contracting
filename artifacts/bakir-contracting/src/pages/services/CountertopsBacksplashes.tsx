@@ -2,7 +2,7 @@ import { useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { QuoteForm } from "@/components/QuoteForm";
 import { CheckCircle2, Phone } from "lucide-react";
-import countertopImg from "@assets/generated_images/service-countertop.jpg";
+import countertopImg from "@/assets/gallery/gallery-p-img42.webp";
 
 export function CountertopsBacksplashes() {
   useEffect(() => {

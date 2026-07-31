@@ -5,10 +5,13 @@ import { CheckCircle2, Star, Quote, Award, Clock, MessageCircle, Sparkles } from
 import { Link } from "wouter";
 
 import heroBg from "@assets/generated_images/hero-basement.jpg";
-import serviceFlooring from "@assets/generated_images/service-flooring.jpg";
-import serviceShower from "@assets/generated_images/service-shower.jpg";
-import serviceKitchen from "@assets/generated_images/service-kitchen.jpg";
 import serviceCarpentry from "@assets/generated_images/service-carpentry.jpg";
+import serviceDrywall from "@assets/generated_images/service-drywall.jpg";
+import realBasement from "@/assets/gallery/gallery-p-img41.webp";
+import realCountertop from "@/assets/gallery/gallery-p-img33.webp";
+import realShower from "@/assets/gallery/gallery-p-img37.webp";
+import realFlooring from "@/assets/gallery/gallery-p-img34.webp";
+import realPainting from "@/assets/gallery/gallery-p-img40.webp";
 
 export function Home() {
   useEffect(() => {
@@ -102,31 +105,31 @@ export function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             <ServiceCard 
-              image={heroBg}
+              image={realBasement}
               title="General Contracting"
               description="Turn unused space into a stunning living area. Complete framing, drywall, flooring, and finishing for a seamless extension of your home."
               link="/services/general-contracting"
             />
             <ServiceCard 
-              image={serviceKitchen}
+              image={realCountertop}
               title="Countertops & Backsplashes"
               description="Stunning quartz, granite, and tile installations. Premium materials with flawless execution for kitchens and bathrooms."
               link="/services/countertops-backsplashes"
             />
             <ServiceCard 
-              image={serviceShower}
+              image={realShower}
               title="Bathroom Renovations"
               description="Luxury custom tile showers, backsplashes, and floors. Impeccable grout lines, waterproofing, and high-end finishes."
               link="/services/bathroom-renovations"
             />
             <ServiceCard 
-              image={serviceKitchen}
+              image={serviceDrywall}
               title="Drywall & Taping"
               description="Smooth, perfect walls ready for paint. Expert boarding, taping, mudding, and sanding with an eye for absolute perfection."
               link="/services/drywall-taping"
             />
             <ServiceCard 
-              image={serviceFlooring}
+              image={realFlooring}
               title="Flooring & Carpet"
               description="Flawless installation of laminate, luxury vinyl plank (LVP), tile, and carpet. Precision cuts and seamless transitions."
               link="/services/flooring-carpet"
@@ -138,7 +141,7 @@ export function Home() {
               link="/services/finishing-carpentry"
             />
             <ServiceCard 
-              image={serviceKitchen}
+              image={realPainting}
               title="Painting & Coatings"
               description="Crisp lines, even coverage, and premium paints. We breathe new life into cabinets, walls, and exteriors with professional application."
               link="/services/painting-coatings"

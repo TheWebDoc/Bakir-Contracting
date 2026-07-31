@@ -2,7 +2,7 @@ import { useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { QuoteForm } from "@/components/QuoteForm";
 import { CheckCircle2, Phone } from "lucide-react";
-import flooringImg from "@assets/generated_images/service-lvp-flooring.jpg";
+import flooringImg from "@/assets/gallery/gallery-p-img45.webp";
 
 export function FlooringCarpet() {
   useEffect(() => {

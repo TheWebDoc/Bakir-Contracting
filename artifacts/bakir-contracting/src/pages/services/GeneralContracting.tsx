@@ -2,7 +2,7 @@ import { useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { QuoteForm } from "@/components/QuoteForm";
 import { CheckCircle2, Phone } from "lucide-react";
-import basementImg from "@assets/generated_images/service-basement-dev.jpg";
+import basementImg from "@/assets/gallery/gallery-p-img36.webp";
 
 export function GeneralContracting() {
   useEffect(() => {

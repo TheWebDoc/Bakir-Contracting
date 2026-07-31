@@ -2,7 +2,7 @@ import { useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { QuoteForm } from "@/components/QuoteForm";
 import { CheckCircle2, Phone } from "lucide-react";
-import paintingImg from "@assets/generated_images/service-painting.jpg";
+import paintingImg from "@/assets/gallery/gallery-p-img38.webp";
 
 export function PaintingCoatings() {
   useEffect(() => {

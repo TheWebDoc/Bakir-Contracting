@@ -2,7 +2,7 @@ import { useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { QuoteForm } from "@/components/QuoteForm";
 import { CheckCircle2, Phone } from "lucide-react";
-import bathroomImg from "@assets/generated_images/service-bathroom.jpg";
+import bathroomImg from "@/assets/gallery/gallery-p-img35.webp";
 
 export function BathroomRenovations() {
   useEffect(() => {
