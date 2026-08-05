@@ -1,0 +1,9 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "BNmqe9N0wNncZ9UnPOpCp"
+uri = "file://bakir-contracting-site.zip"
+type = "unspecified"
+title = "Bakir Contracting — Netlify Upload ZIP"
+description = "Production-built static website with Netlify Forms detection, contact form submission, SPA redirects, and all 52 gallery photos."

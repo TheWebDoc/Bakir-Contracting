@@ -3,15 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
-    <title>Bakir Contracting</title>
-    <meta name="description" content="Bakir Contracting — built on Replit. Update this description to reflect the app." />
+    <title>Bakir Contracting | Edmonton & Sherwood Park Renovations</title>
+    <meta name="description" content="Bakir Contracting delivers high-quality home renovations, custom carpentry, flooring, tile, kitchens, and bathrooms across Edmonton and Sherwood Park." />
     <meta name="robots" content="index, follow" />
-    <meta property="og:title" content="Bakir Contracting" />
-    <meta property="og:description" content="Bakir Contracting — built on Replit. Update this description to reflect the app." />
+    <meta property="og:title" content="Bakir Contracting | Edmonton & Sherwood Park Renovations" />
+    <meta property="og:description" content="High-quality home renovations, custom carpentry, flooring, tile, kitchens, and bathrooms across Edmonton and Sherwood Park." />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Bakir Contracting" />
-    <meta name="twitter:description" content="Bakir Contracting — built on Replit. Update this description to reflect the app." />
+    <meta name="twitter:title" content="Bakir Contracting | Edmonton & Sherwood Park Renovations" />
+    <meta name="twitter:description" content="High-quality home renovations, custom carpentry, flooring, tile, kitchens, and bathrooms across Edmonton and Sherwood Park." />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,11 +19,13 @@
   </head>
   <body>
     <form name="contact" netlify netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="contact" />
       <input type="text" name="firstName" />
       <input type="text" name="lastName" />
       <input type="tel" name="phone" />
       <input type="email" name="email" />
       <textarea name="message"></textarea>
+      <input type="text" name="bot-field" />
     </form>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
