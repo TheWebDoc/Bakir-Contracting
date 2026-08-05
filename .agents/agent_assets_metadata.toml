@@ -7,3 +7,10 @@ uri = "file://bakir-contracting-site.zip"
 type = "unspecified"
 title = "Bakir Contracting — Netlify Upload ZIP"
 description = "Production-built static website with Netlify Forms detection, contact form submission, SPA redirects, and all 52 gallery photos."
+
+[[outputs]]
+id = "qm_7yiJrQWBIyxfOoDXhq"
+uri = "file://bakir-contracting-new-site.zip"
+type = "unspecified"
+title = "Bakir Contracting — Fresh Netlify Upload ZIP"
+description = "A new, unpublished production build with working Netlify Forms detection, SPA redirects, and the complete current website."
