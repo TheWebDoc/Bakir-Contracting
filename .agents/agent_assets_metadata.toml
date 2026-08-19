@@ -12,5 +12,5 @@ description = "Production-built static website with Netlify Forms detection, con
 id = "qm_7yiJrQWBIyxfOoDXhq"
 uri = "file://bakir-contracting-new-site.zip"
 type = "unspecified"
-title = "Bakir Contracting site (SEO updates)"
-description = "New H1 + canonical tag included. Drag onto Netlify's Deploys page to publish."
+title = "Bakir Contracting site — branded blog covers"
+description = "Verified Netlify-ready build with the Bakir logo overlay applied consistently to blog cover images, including future posts."

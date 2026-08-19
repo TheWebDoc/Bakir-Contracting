@@ -1,7 +1,8 @@
 import { useEffect } from "react";
 import { Link, useRoute } from "wouter";
 import ReactMarkdown from "react-markdown";
-import { getPost, blogPosts, resolveImg } from "@/lib/blog";
+import { getPost, blogPosts } from "@/lib/blog";
+import { BlogCover } from "@/components/BlogCover";
 import { Button } from "@/components/ui/button";
 import { QuoteForm } from "@/components/QuoteForm";
 import { ArrowLeft, Phone } from "lucide-react";
@@ -95,16 +96,7 @@ export function BlogPost() {
                   href={`/blog/${p.slug}`}
                   className="group bg-white border border-border rounded-sm overflow-hidden shadow-sm hover:shadow-lg transition-shadow"
                 >
-                  {p.hero && (
-                    <div className="aspect-[16/10] overflow-hidden bg-muted">
-                      <img
-                        src={resolveImg(p.hero)}
-                        alt={p.title}
-                        loading="lazy"
-                        className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-                      />
-                    </div>
-                  )}
+                  <BlogCover hero={p.hero} title={p.title} />
                   <div className="p-5">
                     <span className="text-xs text-muted-foreground">{p.date}</span>
                     <h3 className="text-base font-display font-semibold text-foreground leading-snug mt-1 group-hover:text-primary transition-colors">

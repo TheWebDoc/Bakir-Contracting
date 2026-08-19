@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { Link } from "wouter";
-import { blogPosts, resolveImg } from "@/lib/blog";
+import { blogPosts } from "@/lib/blog";
+import { BlogCover } from "@/components/BlogCover";
 import { Button } from "@/components/ui/button";
 import { Phone } from "lucide-react";
 
@@ -53,22 +54,7 @@ export function Blog() {
                 href={`/blog/${post.slug}`}
                 className="group flex flex-col bg-white border border-border rounded-sm overflow-hidden shadow-sm hover:shadow-lg transition-shadow duration-300"
               >
-                <div className="aspect-[16/10] overflow-hidden bg-muted">
-                  {post.hero ? (
-                    <img
-                      src={resolveImg(post.hero)}
-                      alt={post.title}
-                      loading="lazy"
-                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-                    />
-                  ) : (
-                    <div className="h-full w-full bg-foreground flex items-center justify-center">
-                      <span className="font-display text-primary text-lg tracking-widest uppercase">
-                        Bakir Contracting
-                      </span>
-                    </div>
-                  )}
-                </div>
+                <BlogCover hero={post.hero} title={post.title} />
                 <div className="flex flex-col flex-1 p-6">
                   <div className="flex items-center gap-3 text-xs mb-3">
                     <span className="text-primary font-display tracking-widest uppercase font-medium">
