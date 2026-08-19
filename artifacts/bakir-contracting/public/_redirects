@@ -1,1 +1,44 @@
-/*    /index.html   200
+# Legacy WordPress routes
+/contact-us /contact 301
+/bathrooms /services/bathroom-renovations 301
+/bathroom-renovation /services/bathroom-renovations 301
+/bathroom-renovation-in-sherwood-park /services/bathroom-renovations 301
+/countertop-backsplash /services/countertops-backsplashes 301
+/kitchen-countertops-backsplash /services/countertops-backsplashes 301
+/kitchen-countertop-and-backsplash-installation-in-edmonton /services/countertops-backsplashes 301
+/kitchen-countertop-and-backsplash-installation-in-glenora /services/countertops-backsplashes 301
+/kitchen-countertop-and-backsplash-installation-in-sherwood-park /services/countertops-backsplashes 301
+/kitchen-countertop-and-backsplash-installation-in-st-albert /services/countertops-backsplashes 301
+/kitchen-countertop-and-backsplash-installation-in-wolf-willow /services/countertops-backsplashes 301
+/drywall-and-taping /services/drywall-taping 301
+/drywall-and-taping-in-sherwood-park /services/drywall-taping 301
+/drywall-taping-repair /services/drywall-taping 301
+/finishing-carpentry /services/finishing-carpentry 301
+/finishing-carpentry-in-sherwood-park /services/finishing-carpentry 301
+/flooring /services/flooring-carpet 301
+/general-contracting /services/general-contracting 301
+/general-contractor-in-sherwood-park /services/general-contracting 301
+/painting /services/painting-coatings 301
+/kitchen-renovation /services/countertops-backsplashes 301
+/kitchen-renovation-contractors-edmonton /services/countertops-backsplashes 301
+/basement-development-experts /services/general-contracting 301
+/why-choose-us-for-basement-development /services/general-contracting 301
+/about /#story 301
+/our-story /#story 301
+/process /#process 301
+/reviews /#reviews 301
+
+# Preserve the SPA routes that also use one path segment
+/index.html /index.html 200
+/gallery /index.html 200
+/contact /index.html 200
+/blog /index.html 200
+/favicon.svg /favicon.svg 200
+/robots.txt /robots.txt 200
+/google47601e753ee33a88.html /google47601e753ee33a88.html 200
+
+# Old blog posts previously lived at the site root
+/:slug /blog/:slug 301
+
+# Client-side application fallback
+/* /index.html 200
