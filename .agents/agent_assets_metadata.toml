@@ -12,5 +12,5 @@ description = "Production-built static website with Netlify Forms detection, con
 id = "qm_7yiJrQWBIyxfOoDXhq"
 uri = "file://bakir-contracting-new-site.zip"
 type = "unspecified"
-title = "Bakir Contracting — Fresh Netlify Upload ZIP"
-description = "A new, unpublished production build with working Netlify Forms detection, SPA redirects, and the complete current website."
+title = "Bakir Contracting site (with Google verification file)"
+description = "Latest build — drag this zip onto your Netlify project's Deploys page."
