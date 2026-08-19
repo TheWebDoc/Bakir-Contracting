@@ -45,7 +45,7 @@ export function Home() {
               </div>
               
               <h1 className="text-5xl md:text-6xl lg:text-7xl font-display font-semibold leading-[1.1] tracking-tight">
-                EXCEPTIONAL CRAFTSMANSHIP <span className="text-primary block">FOR YOUR HOME.</span>
+                EDMONTON & SHERWOOD PARK <span className="text-primary block">HOME RENOVATIONS</span>
               </h1>
               
               <p className="text-lg md:text-xl text-gray-300 font-light max-w-2xl leading-relaxed">
