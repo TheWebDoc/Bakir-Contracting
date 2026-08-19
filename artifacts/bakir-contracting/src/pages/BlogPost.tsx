@@ -55,9 +55,7 @@ export function BlogPost() {
           <article className="prose prose-lg max-w-3xl mx-auto prose-headings:font-display prose-headings:text-foreground prose-a:text-primary prose-strong:text-foreground prose-img:rounded-sm prose-img:shadow-md">
             <ReactMarkdown
               components={{
-                img: ({ src, alt }) => (
-                  <img src={src} alt={alt ?? ""} loading="lazy" className="w-full rounded-sm shadow-md" />
-                ),
+                img: () => null,
                 a: ({ href, children }) => {
                   const h = href ?? "#";
                   if (h.startsWith("https://bakircontracting.com")) {
