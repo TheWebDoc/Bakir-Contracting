@@ -26,5 +26,5 @@ description = "2400×360 transparent PNG of the RenovationFind Certified and WCB
 id = "b_jFkrMl_nVO--JCeqL4q"
 uri = "file://artifacts/bakir-contracting/public/downloads/bakir-contracting-logo-high-resolution.png"
 type = "image"
-title = "Bakir Contracting Corp logo — saved PNG"
-description = "The saved logo supplied by you, cleaned of the white background and used consistently across the website header, footer, and blog branding."
+title = "Bakir logo — corrected right edge"
+description = "Updated transparent PNG with additional right-side padding so the final P in Corp is fully visible."

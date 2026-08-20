@@ -82,7 +82,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
               alt="Bakir Contracting Logo" 
               className={cn(
                 "h-auto transition-all duration-300", 
-                isScrolled ? "w-40" : "w-48"
+                isScrolled ? "w-36" : "w-40"
               )} 
             />
           </Link>
