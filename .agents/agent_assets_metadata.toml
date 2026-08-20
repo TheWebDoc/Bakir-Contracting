@@ -28,3 +28,10 @@ uri = "file://artifacts/bakir-contracting/public/downloads/bakir-contracting-log
 type = "image"
 title = "Bakir Contracting logo — final white-background PNG"
 description = "Final supplied white-background logo, cropped to remove external margins and used in the header, footer, and blog branding."
+
+[[outputs]]
+id = "JyOPfuFn-62PRqXRxFVJX"
+uri = "file://bakir-contracting-netlify.zip"
+type = "unspecified"
+title = "Bakir Contracting — Netlify-ready zip"
+description = "Latest production build with the final white-background logo, mobile navigation, quartz and granite-only countertops content, redirects, and all required assets at the archive root. Upload this zip in Netlify Deploys."
