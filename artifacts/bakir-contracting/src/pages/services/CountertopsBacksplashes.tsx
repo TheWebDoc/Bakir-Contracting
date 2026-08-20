@@ -50,7 +50,7 @@ export function CountertopsBacksplashes() {
                 At Bakir Contracting, we specialize in delivering top-notch countertop installation and backsplash installation services throughout Edmonton, Sherwood Park, St. Albert, Leduc, Spruce Grove, and Fort Saskatchewan. Whether you're renovating your kitchen or upgrading your bathroom, we provide custom solutions, high-quality materials, and expert craftsmanship to make your space truly shine.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                A beautiful <strong>countertop</strong> and stylish <strong>backsplash</strong> can completely transform the look of your kitchen or bathroom. Whether you're looking for the sleek elegance of <strong>quartz</strong>, the timeless appeal of <strong>granite</strong>, or the vibrant patterns of <strong>marble</strong>, we offer a wide range of countertop options that will suit your taste and budget. Our <strong>backsplash installations</strong> are designed to complement your countertops, creating a cohesive, stylish look that enhances the functionality and beauty of your space.
+                A beautiful <strong>countertop</strong> and stylish <strong>backsplash</strong> can completely transform the look of your kitchen or bathroom. We focus on the sleek elegance of <strong>quartz</strong> and the timeless appeal of <strong>granite</strong>, with backsplash installations designed to complement your countertops and create a cohesive, stylish look.
               </p>
             </div>
             <div>
@@ -68,10 +68,10 @@ export function CountertopsBacksplashes() {
                 Our Countertop Installation Services
               </h3>
               <p className="text-muted-foreground mb-6">
-                We offer expert countertop installation for all types of materials, including:
+                We offer expert installation for the two countertop materials we recommend:
               </p>
               <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                {["Granite Countertops", "Quartz Countertops", "Marble Countertops", "Laminate Countertops", "Wooden Countertops"].map((item) => (
+                {["Granite Countertops", "Quartz Countertops"].map((item) => (
                   <li key={item} className="flex items-center gap-3">
                     <CheckCircle2 className="h-5 w-5 text-primary shrink-0" />
                     <span className="text-foreground font-medium">{item}</span>
@@ -141,19 +141,19 @@ export function CountertopsBacksplashes() {
 
             <div className="bg-primary/5 p-8 rounded-sm border border-primary/20">
               <h4 className="text-xl font-display font-semibold text-foreground mb-4">
-                Quartz, Laminate & Backsplash Options
+                Quartz, Granite & Backsplash Options
               </h4>
               <div className="space-y-4">
                 <div>
                   <h5 className="font-semibold text-foreground mb-2">Quartz</h5>
                   <p className="text-muted-foreground">
-                    We have a wide variety of stone countertops such as quartz and granite to suit your needs and budget, starting from $40/sqft supply and install
+                    Quartz countertops offer a clean, modern look with a wide range of colours and patterns. They are durable, low-maintenance, and well suited to busy Edmonton-area kitchens and bathrooms.
                   </p>
                 </div>
                 <div>
-                  <h5 className="font-semibold text-foreground mb-2">Laminate</h5>
+                  <h5 className="font-semibold text-foreground mb-2">Granite</h5>
                   <p className="text-muted-foreground">
-                    For a more affordable option we can provide a wide range of formica/laminate cabinets to suit your needs!
+                    Granite provides a natural stone surface with distinctive colour and movement. Each slab is unique, durable, and brings a timeless finish to kitchens, islands, and bathroom vanities.
                   </p>
                 </div>
                 <div>

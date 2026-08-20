@@ -14,3 +14,10 @@ uri = "file://bakir-contracting-new-site.zip"
 type = "unspecified"
 title = "Bakir Contracting site — uniform logo blog covers"
 description = "Final Netlify-ready build with all blog covers photo-free, centered Bakir logo branding, and historical inline article photos removed from display."
+
+[[outputs]]
+id = "AS-JdQIZWFexBQ4jMiDCD"
+uri = "file://artifacts/bakir-contracting/public/downloads/bakir-quality-logo-high-resolution.png"
+type = "image"
+title = "Bakir quality badge — high-resolution PNG"
+description = "2400×360 transparent PNG of the RenovationFind Certified and WCB badge shown in the website header."

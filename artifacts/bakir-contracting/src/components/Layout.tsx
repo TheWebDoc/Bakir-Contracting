@@ -1,6 +1,6 @@
 import { useRef, useState } from "react";
 import { Link } from "wouter";
-import { Phone, Mail, MapPin, ChevronDown } from "lucide-react";
+import { Phone, Mail, MapPin, ChevronDown, Menu } from "lucide-react";
 import logo from "@assets/brand/bakir-logo.png";
 import qualityLogo from "@assets/brand/bakir-quality-logo.png";
 import { useScrollY } from "@/hooks/use-scroll-y";
@@ -27,6 +27,20 @@ export function Layout({ children }: { children: React.ReactNode }) {
     if (closeTimer.current) clearTimeout(closeTimer.current);
     closeTimer.current = setTimeout(() => setServicesOpen(false), 150);
   };
+
+  const mobileMenuItems = [
+    ["Home", "/"],
+    ["Gallery", "/gallery"],
+    ["Blog", "/blog"],
+    ["Contact", "/contact"],
+    ["General Contracting", "/services/general-contracting"],
+    ["Countertops & Backsplashes", "/services/countertops-backsplashes"],
+    ["Bathroom Renovations", "/services/bathroom-renovations"],
+    ["Drywall & Taping", "/services/drywall-taping"],
+    ["Flooring & Carpet", "/services/flooring-carpet"],
+    ["Finishing Carpentry", "/services/finishing-carpentry"],
+    ["Painting & Coatings", "/services/painting-coatings"],
+  ];
 
   return (
     <div className="flex min-h-screen flex-col bg-background">
@@ -120,6 +134,28 @@ export function Layout({ children }: { children: React.ReactNode }) {
           <div className="flex items-center gap-4">
             <div className="hidden lg:block">
               <img src={qualityLogo} alt="Quality Guarantee" className="h-10 w-auto opacity-90" />
+            </div>
+            <div className="md:hidden">
+              <DropdownMenu>
+                <DropdownMenuTrigger
+                  aria-label="Open website menu"
+                  className="inline-flex h-11 w-11 items-center justify-center rounded-sm border border-foreground/15 text-foreground transition-colors hover:border-primary hover:text-primary focus:outline-none focus:ring-2 focus:ring-primary"
+                >
+                  <Menu className="h-6 w-6" />
+                </DropdownMenuTrigger>
+                <DropdownMenuContent align="end" sideOffset={10} className="w-72">
+                  {mobileMenuItems.map(([label, href]) => (
+                    <DropdownMenuItem asChild key={href}>
+                      <Link
+                        href={href}
+                        className="w-full cursor-pointer py-3 font-display text-sm font-medium uppercase tracking-widest"
+                      >
+                        {label}
+                      </Link>
+                    </DropdownMenuItem>
+                  ))}
+                </DropdownMenuContent>
+              </DropdownMenu>
             </div>
             <Button asChild size={isScrolled ? "default" : "lg"} className="hidden sm:flex transition-all">
               <Link href="/contact">Request A Quote</Link>
