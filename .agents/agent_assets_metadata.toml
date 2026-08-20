@@ -21,3 +21,10 @@ uri = "file://artifacts/bakir-contracting/public/downloads/bakir-quality-logo-hi
 type = "image"
 title = "Bakir quality badge — high-resolution PNG"
 description = "2400×360 transparent PNG of the RenovationFind Certified and WCB badge shown in the website header."
+
+[[outputs]]
+id = "b_jFkrMl_nVO--JCeqL4q"
+uri = "file://artifacts/bakir-contracting/public/downloads/bakir-contracting-logo-high-resolution.png"
+type = "image"
+title = "Bakir Contracting Corp logo — high-resolution PNG"
+description = "Corrected transparent PNG of the blue BAKIR Contracting Corp logo from the attached image, enlarged to 1200×536."
