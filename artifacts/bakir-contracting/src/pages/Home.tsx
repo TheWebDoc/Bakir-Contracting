@@ -12,6 +12,7 @@ import realCountertop from "@/assets/gallery/gallery-p-img33.webp";
 import realShower from "@/assets/gallery/gallery-p-img37.webp";
 import realFlooring from "@/assets/gallery/gallery-p-img34.webp";
 import realPainting from "@/assets/gallery/gallery-p-img40.webp";
+import beforeAfterKitchen from "@/assets/gallery/gallery-p-img2.webp";
 
 export function Home() {
   useEffect(() => {
@@ -88,6 +89,50 @@ export function Home() {
         </div>
       </section>
 
+      {/* SEO RENOVATION OVERVIEW */}
+      <section className="py-20 bg-white" id="renovation-services">
+        <div className="container mx-auto px-6">
+          <div className="max-w-3xl mx-auto text-center space-y-5 mb-12">
+            <p className="text-primary font-display tracking-widest uppercase font-medium">Edmonton & Sherwood Park Renovations</p>
+            <h2 className="text-4xl md:text-5xl font-display font-semibold text-foreground">
+              Home Renovations Built Around How You Live
+            </h2>
+            <p className="text-lg text-muted-foreground leading-relaxed">
+              Bakir Contracting helps homeowners in Edmonton and Sherwood Park improve the spaces they use every day. From kitchens and bathrooms to finished basements and coordinated whole-home renovations, we combine thoughtful planning, trusted trades, and careful finishing to create homes that feel more functional and more like your own.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <RenovationSpecialtyCard
+              title="Kitchen Renovations"
+              description="Improve your kitchen with better storage, practical layouts, quartz or granite countertops, backsplash installation, lighting, and detailed finishing."
+              link="/services/countertops-backsplashes"
+            />
+            <RenovationSpecialtyCard
+              title="Full Home Renovations"
+              description="Coordinate multiple rooms and trades through one clear plan, from demolition and rough-ins to flooring, paint, trim, and final details."
+              link="/services/general-contracting"
+            />
+            <RenovationSpecialtyCard
+              title="Bathroom Renovations"
+              description="Create a more comfortable bathroom with durable tile, waterproofing, custom showers, updated fixtures, practical storage, and clean finishes."
+              link="/services/bathroom-renovations"
+            />
+            <RenovationSpecialtyCard
+              title="Basement Renovations"
+              description="Turn underused basement space into a family room, office, guest area, or entertainment zone with coordinated construction and finishing."
+              link="/services/general-contracting"
+            />
+          </div>
+
+          <div className="flex justify-center mt-10">
+            <Button asChild size="lg">
+              <a href={`${import.meta.env.BASE_URL}contact`}>Request a Consultation</a>
+            </Button>
+          </div>
+        </div>
+      </section>
+
       {/* SERVICES GRID */}
       <section className="py-24 bg-background relative" id="services">
         <div className="container mx-auto px-6">
@@ -146,6 +191,39 @@ export function Home() {
               description="Crisp lines, even coverage, and premium paints. We breathe new life into cabinets, walls, and exteriors with professional application."
               link="/services/painting-coatings"
             />
+          </div>
+        </div>
+      </section>
+
+      {/* BEFORE & AFTER PROJECT GALLERY */}
+      <section className="py-24 bg-white" id="projects">
+        <div className="container mx-auto px-6">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div className="relative overflow-hidden rounded-sm shadow-lg border border-border">
+              <img
+                src={beforeAfterKitchen}
+                alt="Before and after kitchen renovation in Edmonton and Sherwood Park"
+                className="w-full h-auto"
+                loading="lazy"
+              />
+            </div>
+            <div className="space-y-6">
+              <p className="text-primary font-display tracking-widest uppercase font-medium">Project Gallery</p>
+              <h2 className="text-4xl md:text-5xl font-display font-semibold text-foreground">
+                See the Difference Careful Planning Makes
+              </h2>
+              <p className="text-lg text-muted-foreground leading-relaxed">
+                Before-and-after transformations show how the right layout, materials, and installation plan can change the way a home feels. Browse Bakir Contracting’s project gallery for kitchen, bathroom, flooring, basement, and finishing work completed for Edmonton-area homeowners.
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4">
+                <Button asChild size="lg">
+                  <Link href="/gallery">View Project Gallery</Link>
+                </Button>
+                <Button asChild size="lg" variant="outline">
+                  <a href={`${import.meta.env.BASE_URL}contact`}>Request a Consultation</a>
+                </Button>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -372,6 +450,29 @@ function ServiceCard({ image, title, description, link }: { image: string, title
         </div>
       </div>
     </div>
+  );
+}
+
+function RenovationSpecialtyCard({
+  title,
+  description,
+  link,
+}: {
+  title: string;
+  description: string;
+  link: string;
+}) {
+  return (
+    <article className="border border-border bg-background p-6 rounded-sm shadow-sm hover:shadow-md transition-shadow flex flex-col">
+      <h3 className="text-2xl font-display font-semibold text-foreground mb-3">{title}</h3>
+      <p className="text-muted-foreground leading-relaxed text-sm flex-1">{description}</p>
+      <Link
+        href={link}
+        className="mt-6 text-primary font-display uppercase tracking-widest text-sm font-medium hover:text-foreground transition-colors inline-flex items-center gap-2"
+      >
+        Explore Service <span aria-hidden="true">&rarr;</span>
+      </Link>
+    </article>
   );
 }
 

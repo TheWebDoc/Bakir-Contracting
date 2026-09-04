@@ -14,7 +14,22 @@ export function BlogPost() {
 
   useEffect(() => {
     window.scrollTo(0, 0);
-    if (post) document.title = `${post.title} | Bakir Contracting`;
+    if (post) {
+      document.title = `${post.title} | Bakir Contracting`;
+      const description = document.querySelector('meta[name="description"]');
+      if (description) description.setAttribute("content", post.excerpt);
+
+      const socialMetadata = [
+        ["og:title", post.title],
+        ["og:description", post.excerpt],
+        ["twitter:title", post.title],
+        ["twitter:description", post.excerpt],
+      ];
+      socialMetadata.forEach(([property, content]) => {
+        const meta = document.querySelector(`meta[property="${property}"], meta[name="${property}"]`);
+        if (meta) meta.setAttribute("content", content);
+      });
+    }
   }, [post]);
 
   if (!post) return <NotFound />;

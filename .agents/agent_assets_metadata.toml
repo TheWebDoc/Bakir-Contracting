@@ -7,6 +7,7 @@ uri = "file://bakir-contracting-site.zip"
 type = "unspecified"
 title = "Bakir Contracting — Netlify Upload ZIP"
 description = "Production-built static website with Netlify Forms detection, contact form submission, SPA redirects, and all 52 gallery photos."
+logical_id = "c3dbd495-d817-4aa2-9a0e-3c226d76e8e1"
 
 [[outputs]]
 id = "qm_7yiJrQWBIyxfOoDXhq"
@@ -14,6 +15,7 @@ uri = "file://bakir-contracting-new-site.zip"
 type = "unspecified"
 title = "Bakir Contracting site — uniform logo blog covers"
 description = "Final Netlify-ready build with all blog covers photo-free, centered Bakir logo branding, and historical inline article photos removed from display."
+logical_id = "0774b7dc-9b78-43a8-957c-47adcf1df739"
 
 [[outputs]]
 id = "AS-JdQIZWFexBQ4jMiDCD"
@@ -21,6 +23,7 @@ uri = "file://artifacts/bakir-contracting/public/downloads/bakir-quality-logo-hi
 type = "image"
 title = "Bakir quality badge — high-resolution PNG"
 description = "2400×360 transparent PNG of the RenovationFind Certified and WCB badge shown in the website header."
+logical_id = "321d0f1f-25a4-427f-a706-dfdf9b46b248"
 
 [[outputs]]
 id = "b_jFkrMl_nVO--JCeqL4q"
@@ -28,6 +31,7 @@ uri = "file://artifacts/bakir-contracting/public/downloads/bakir-contracting-log
 type = "image"
 title = "Bakir Contracting logo — final white-background PNG"
 description = "Final supplied white-background logo, cropped to remove external margins and used in the header, footer, and blog branding."
+logical_id = "7dd82c0f-2fe5-4236-80b2-2aa2fc63806c"
 
 [[outputs]]
 id = "JyOPfuFn-62PRqXRxFVJX"
@@ -35,3 +39,18 @@ uri = "file://bakir-contracting-netlify.zip"
 type = "unspecified"
 title = "Bakir Contracting — Netlify-ready zip"
 description = "Latest production build with the final white-background logo, mobile navigation, quartz and granite-only countertops content, redirects, and all required assets at the archive root. Upload this zip in Netlify Deploys."
+logical_id = "7de3b36b-3558-49cf-a1ac-78f1f51a4300"
+
+[[outputs]]
+id = "_xWipZPz3xWmMNmG1AzD8"
+uri = "file://bakir-contracting-seo-netlify.zip"
+type = "unspecified"
+title = "Bakir Contracting SEO Netlify Build"
+description = "Updated Netlify-ready production archive with the new Edmonton home renovations article, homepage SEO service overview, before-and-after project feature, consultation CTAs, and refreshed metadata."
+logical_id = "82d7ffc4-dcf5-487d-8961-98851e4bde2c"
+content_hash = "sha256:e7d7162f1b561d760e6ea152fbbb0ab4a63a45f1ad1f5c573d4b822eca861df5"
+size = 12968675
+mtime_ms = 1788560605829
+storage_uri = "gcs://replit-rams-assets-kirk/rams/assets/repl:fade2eab-adcb-4a44-b4cd-ba83e7b03c88/82d7ffc4-dcf5-487d-8961-98851e4bde2c/8b65d109-f6b4-404d-bbd8-aa60bd5b0663"
+storage_version_token = "1788560612934366"
+content_type = "application/octet-stream"

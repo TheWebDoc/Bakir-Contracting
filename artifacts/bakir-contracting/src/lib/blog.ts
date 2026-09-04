@@ -1,5 +1,6 @@
 import postsData from "@/content/blog-posts.json";
 import { august2026StAlbertRenovationGuide } from "@/content/august-2026-st-albert-renovation-guide";
+import { edmontonHomeRenovationsGuide } from "@/content/edmonton-home-renovations-guide";
 
 export interface BlogPost {
   slug: string;
@@ -21,6 +22,7 @@ export function resolveImg(path: string | null): string | undefined {
 }
 
 export const blogPosts: BlogPost[] = [
+  edmontonHomeRenovationsGuide,
   august2026StAlbertRenovationGuide,
   ...(postsData as BlogPost[]),
 ].map((p) => ({
