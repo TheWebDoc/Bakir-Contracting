@@ -17,14 +17,17 @@ const images = Object.entries(imageModules)
   })
   .sort((a, b) => a.order - b.order);
 
-// Gallery metadata is set when the route is opened so it remains correct during SPA navigation.
-
 export function Gallery() {
   const [lightbox, setLightbox] = useState<number | null>(null);
 
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = "Project Gallery | Our Past Work | Bakir Contracting";
+    setPageMetadata({
+      title: "Renovation Project Gallery | Bakir Contracting",
+      description:
+        "Browse real kitchen, bathroom, basement, flooring, tile, painting, and finishing projects completed by Bakir Contracting.",
+      path: "/gallery",
+    });
   }, []);
 
   const close = useCallback(() => setLightbox(null), []);
