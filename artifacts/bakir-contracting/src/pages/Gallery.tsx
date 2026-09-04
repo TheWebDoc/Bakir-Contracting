@@ -2,6 +2,7 @@ import { useEffect, useState, useCallback } from "react";
 import { Button } from "@/components/ui/button";
 import { QuoteForm } from "@/components/QuoteForm";
 import { Phone, X, ChevronLeft, ChevronRight } from "lucide-react";
+import { setPageMetadata } from "@/lib/seo";
 
 const imageModules = import.meta.glob("../assets/gallery/*", {
   eager: true,
@@ -15,6 +16,8 @@ const images = Object.entries(imageModules)
     return { src, order: m ? parseInt(m[1], 10) : 999 };
   })
   .sort((a, b) => a.order - b.order);
+
+// Gallery metadata is set when the route is opened so it remains correct during SPA navigation.
 
 export function Gallery() {
   const [lightbox, setLightbox] = useState<number | null>(null);

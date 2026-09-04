@@ -4,11 +4,17 @@ import { blogPosts } from "@/lib/blog";
 import { BlogCover } from "@/components/BlogCover";
 import { Button } from "@/components/ui/button";
 import { Phone } from "lucide-react";
+import { setPageMetadata } from "@/lib/seo";
 
 export function Blog() {
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = "Renovation Blog | Tips & Guides | Bakir Contracting";
+    setPageMetadata({
+      title: "Renovation Blog | Tips & Guides | Bakir Contracting",
+      description:
+        "Practical renovation tips, planning guides, and contractor insights for Edmonton and Sherwood Park homeowners.",
+      path: "/blog",
+    });
   }, []);
 
   return (

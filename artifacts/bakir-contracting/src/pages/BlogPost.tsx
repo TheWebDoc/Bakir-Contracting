@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { QuoteForm } from "@/components/QuoteForm";
 import { ArrowLeft, Phone } from "lucide-react";
 import NotFound from "@/pages/not-found";
+import { setPageMetadata } from "@/lib/seo";
 
 export function BlogPost() {
   const [, params] = useRoute("/blog/:slug");
@@ -15,19 +16,11 @@ export function BlogPost() {
   useEffect(() => {
     window.scrollTo(0, 0);
     if (post) {
-      document.title = `${post.title} | Bakir Contracting`;
-      const description = document.querySelector('meta[name="description"]');
-      if (description) description.setAttribute("content", post.excerpt);
-
-      const socialMetadata = [
-        ["og:title", post.title],
-        ["og:description", post.excerpt],
-        ["twitter:title", post.title],
-        ["twitter:description", post.excerpt],
-      ];
-      socialMetadata.forEach(([property, content]) => {
-        const meta = document.querySelector(`meta[property="${property}"], meta[name="${property}"]`);
-        if (meta) meta.setAttribute("content", content);
+      setPageMetadata({
+        title: `${post.title} | Bakir Contracting`,
+        description: post.excerpt,
+        path: `/blog/${post.slug}`,
+        type: "article",
       });
     }
   }, [post]);

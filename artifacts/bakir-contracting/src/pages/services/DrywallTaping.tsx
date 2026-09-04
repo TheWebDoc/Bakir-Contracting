@@ -3,11 +3,17 @@ import { Button } from "@/components/ui/button";
 import { QuoteForm } from "@/components/QuoteForm";
 import { CheckCircle2, Phone } from "lucide-react";
 import drywallImg from "@assets/generated_images/service-drywall.jpg";
+import { setPageMetadata } from "@/lib/seo";
 
 export function DrywallTaping() {
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = "Professional Drywall Installation & Taping | Bakir Contracting Edmonton";
+    setPageMetadata({
+      title: "Drywall Installation & Taping | Edmonton & Sherwood Park",
+      description:
+        "Get smooth, professional drywall installation and taping for renovation projects in Edmonton and Sherwood Park from Bakir Contracting.",
+      path: "/services/drywall-taping",
+    });
   }, []);
 
   return (

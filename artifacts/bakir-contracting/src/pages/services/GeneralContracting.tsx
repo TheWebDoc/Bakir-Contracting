@@ -3,11 +3,17 @@ import { Button } from "@/components/ui/button";
 import { QuoteForm } from "@/components/QuoteForm";
 import { CheckCircle2, Phone } from "lucide-react";
 import basementImg from "@/assets/gallery/gallery-p-img36.webp";
+import { setPageMetadata } from "@/lib/seo";
 
 export function GeneralContracting() {
   useEffect(() => {
     window.scrollTo(0, 0);
-    document.title = "General Contracting & Basement Development | Bakir Contracting Edmonton";
+    setPageMetadata({
+      title: "General Contracting & Basement Development | Bakir Contracting",
+      description:
+        "Plan basement development and coordinated home renovation projects with Bakir Contracting in Edmonton and Sherwood Park.",
+      path: "/services/general-contracting",
+    });
   }, []);
 
   return (

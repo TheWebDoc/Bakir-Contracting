@@ -1,8 +1,19 @@
 import { Layout } from "@/components/Layout";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
+import { useEffect } from "react";
+import { setPageMetadata } from "@/lib/seo";
 
 export default function NotFound() {
+  useEffect(() => {
+    setPageMetadata({
+      title: "Page Not Found | Bakir Contracting",
+      description: "The page you requested could not be found.",
+      path: "/404",
+      noindex: true,
+    });
+  }, []);
+
   return (
     <Layout>
       <div className="min-h-[70vh] flex flex-col items-center justify-center text-center px-4">
