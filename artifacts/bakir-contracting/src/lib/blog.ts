@@ -1,6 +1,7 @@
 import postsData from "@/content/blog-posts.json";
 import { august2026StAlbertRenovationGuide } from "@/content/august-2026-st-albert-renovation-guide";
 import { edmontonHomeRenovationsGuide } from "@/content/edmonton-home-renovations-guide";
+import { bathroomRenovationSherwoodParkGuide } from "@/content/bathroom-renovation-sherwood-park-guide";
 
 export interface BlogPost {
   slug: string;
@@ -11,6 +12,8 @@ export interface BlogPost {
   categories: string[];
   hero: string | null;
   excerpt: string;
+  seoTitle?: string;
+  metaDescription?: string;
   body: string;
 }
 
@@ -22,6 +25,7 @@ export function resolveImg(path: string | null): string | undefined {
 }
 
 export const blogPosts: BlogPost[] = [
+  bathroomRenovationSherwoodParkGuide,
   edmontonHomeRenovationsGuide,
   august2026StAlbertRenovationGuide,
   ...(postsData as BlogPost[]),

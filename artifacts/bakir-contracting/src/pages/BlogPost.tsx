@@ -17,8 +17,8 @@ export function BlogPost() {
     window.scrollTo(0, 0);
     if (post) {
       setPageMetadata({
-        title: `${post.title} | Bakir Contracting`,
-        description: post.excerpt,
+        title: post.seoTitle ?? `${post.title} | Bakir Contracting`,
+        description: post.metaDescription ?? post.excerpt,
         path: `/blog/${post.slug}`,
         type: "article",
       });
