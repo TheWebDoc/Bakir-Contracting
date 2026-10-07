@@ -51,8 +51,8 @@ export function Home() {
                 <CheckCircle2 className="h-4 w-4" /> Edmonton & Sherwood Park
               </div>
               
-              <h1 className="text-5xl md:text-6xl lg:text-7xl font-display font-semibold leading-[1.1] tracking-tight">
-                EDMONTON & SHERWOOD PARK <span className="text-primary block">HOME RENOVATIONS</span>
+              <h1 className="text-5xl md:text-6xl lg:text-6xl font-display font-semibold leading-[1.1] tracking-tight">
+                Home Renovations <span className="text-primary block">in Edmonton &amp; Sherwood Park</span>
               </h1>
               
               <p className="text-lg md:text-xl text-gray-300 font-light max-w-2xl leading-relaxed">
@@ -104,7 +104,7 @@ export function Home() {
               Home Renovations Built Around How You Live
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Bakir Contracting helps homeowners in Edmonton and Sherwood Park improve the spaces they use every day. From kitchens and bathrooms to finished basements and coordinated whole-home renovations, we combine thoughtful planning, trusted trades, and careful finishing to create homes that feel more functional and more like your own.
+              Bakir Contracting helps homeowners in Edmonton and Sherwood Park improve the spaces they use every day. From kitchens and bathrooms to finished basements and coordinated whole-home renovations, we combine thoughtful planning, trusted trades, and careful finishing to create homes that feel more functional and more like your own. We guide each project from the initial consultation and design discussion through budgeting, construction, and the final walkthrough.
             </p>
           </div>
 
@@ -243,33 +243,33 @@ export function Home() {
               TRANSPARENT AND EASY-TO-FOLLOW
             </h2>
             <p className="text-muted-foreground text-lg">
-              We strive to make this process as simple as possible for the customer, and understand the importance of guiding and ensuring participation of our clients from start to finish. We value <strong>transparancy</strong> and maintaining an open <strong>communication</strong>. Our step by step ensures customers are always informed each step of the way, and that necessary details are gathered to ensure a <strong>smooth</strong> process.
+              We strive to make this process as simple as possible for the customer, guiding clients from the first consultation through the final walkthrough. We value <strong>transparency</strong> and open <strong>communication</strong>, so customers understand the design, budget, schedule, and next steps throughout the project.
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">
             <ProcessStep 
               number="01"
-              title="THE ESTIMATE"
-              subtitle="Clear, Detailed, and Comprehensive"
+              title="CONSULTATION & DESIGN"
+              subtitle="Understand Your Goals and Plan the Work"
               icon={<MessageCircle className="h-8 w-8" />}
-              description="The first step in our process is the initial walk-through. We take the time to understand exactly what needs to be done, addressing any special considerations you may have. During this step, we'll also discuss your colour and design ideas, the prep work required on your end, and the overall timeline for your project."
-              details="We'll measure your space, evaluate the current condition of the surfaces, and provide you with multiple quote options to help you choose the best fit for your needs. Depending on the scope of the work, the estimate may be provided on the spot or sent to you via email shortly after the walk-through."
+              description="We start with a consultation and project walk-through to understand your goals, priorities, and any special considerations. We discuss design ideas, the condition of the space, preparation, and a practical timeline."
+              details="We measure the space, assess existing conditions, and prepare a clear estimate with options where appropriate. This gives you a defined scope and a useful starting point for budgeting before work begins."
             />
             
             <ProcessStep 
               number="02"
-              title="THE CONFIRMATION"
-              subtitle="Finalizing Details for a Smooth Start"
+              title="BUDGET & CONFIRMATION"
+              subtitle="Finalize Scope, Materials, and Schedule"
               icon={<CheckCircle2 className="h-8 w-8" />}
-              description="Once you approve the quote, we'll schedule a follow-up call to review all the details and ensure everything is set for the job. During this call, we'll finalize the colours, materials, and timelines, and discuss the work hours that fit your schedule."
-              details="Our goal is to have a clear, agreed-upon plan before any work begins, ensuring there are no surprises along the way."
+              description="Once you approve the estimate, we review the agreed scope and budget, confirm colours and materials, and set the project schedule and work hours."
+              details="We aim to have a clear, shared plan before construction begins so expectations, selections, and next steps are understood."
             />
             
             <ProcessStep 
               number="03"
-              title="THE JOB"
-              subtitle="Seamless Execution with Ongoing Communication"
+              title="CONSTRUCTION"
+              subtitle="Coordinated Work with Ongoing Communication"
               icon={<Clock className="h-8 w-8" />}
               description="Once the project kicks off, we maintain open communication throughout. A project manager will be your primary point of contact, keeping you updated on the progress, answering questions, and addressing any concerns."
               details="We make sure that all contractors and employees have access to your shared contact info, so they can communicate directly with you regarding their daily arrivals, work schedules, and any updates throughout the day. We encourage you to voice any concerns or questions at any point during the project. The more communication we have, the smoother the process will be."
@@ -277,8 +277,8 @@ export function Home() {
             
             <ProcessStep 
               number="04"
-              title="FINAL TOUCHES"
-              subtitle="Quality Control and Clean-Up"
+              title="FINAL WALKTHROUGH"
+              subtitle="Quality Check, Touch-Ups, and Clean-Up"
               icon={<Sparkles className="h-8 w-8" />}
               description="At the end of every job, we allocate time for final touch-ups and clean-up to ensure everything is in perfect condition. Our team will walk through your project with you, marking any deficiencies with green tape and addressing any concerns before completing the final touches."
               details="We take pride in delivering top-notch results, so we make sure everything meets your expectations."
