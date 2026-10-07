@@ -54,8 +54,8 @@ export function Contact() {
                   </div>
                   <div>
                     <p className="text-sm text-muted-foreground">Email</p>
-                    <a href="mailto:info@bakircontracting.com" className="text-foreground hover:text-primary transition-colors">
-                      info@bakircontracting.com
+                    <a href="mailto:bakircontractingcorp@gmail.com" className="text-foreground hover:text-primary transition-colors">
+                      bakircontractingcorp@gmail.com
                     </a>
                   </div>
                 </li>

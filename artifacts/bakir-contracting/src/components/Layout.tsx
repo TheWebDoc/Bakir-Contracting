@@ -54,9 +54,9 @@ export function Layout({ children }: { children: React.ReactNode }) {
             </span>
           </div>
           <div className="flex items-center gap-6">
-            <a href="mailto:info@bakircontracting.com" className="flex items-center gap-2 hover:text-primary transition-colors">
+            <a href="mailto:bakircontractingcorp@gmail.com" className="flex items-center gap-2 hover:text-primary transition-colors">
               <Mail className="h-3.5 w-3.5 text-primary" />
-              info@bakircontracting.com
+              bakircontractingcorp@gmail.com
             </a>
             <a href="tel:7806555709" className="flex items-center gap-2 font-display text-sm tracking-wider text-primary">
               <Phone className="h-3.5 w-3.5" />
@@ -225,8 +225,8 @@ export function Layout({ children }: { children: React.ReactNode }) {
               </li>
               <li className="flex items-start gap-3">
                 <Mail className="h-5 w-5 text-primary shrink-0" />
-                <a href="mailto:info@bakircontracting.com" className="hover:text-primary transition-colors">
-                  info@bakircontracting.com
+                <a href="mailto:bakircontractingcorp@gmail.com" className="hover:text-primary transition-colors">
+                  bakircontractingcorp@gmail.com
                 </a>
               </li>
               <li className="flex items-start gap-3">
