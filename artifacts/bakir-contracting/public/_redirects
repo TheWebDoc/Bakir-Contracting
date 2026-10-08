@@ -30,6 +30,9 @@
 
 # Preserve the SPA routes that also use one path segment
 /bathroom-renovations-sherwood-park /index.html 200
+/bathroom-renovation-st-albert /index.html 200
+/kitchen-renovations-sherwood-park /index.html 200
+/kitchen-renovations-st-albert /index.html 200
 /index.html /index.html 200
 /gallery /index.html 200
 /contact /index.html 200

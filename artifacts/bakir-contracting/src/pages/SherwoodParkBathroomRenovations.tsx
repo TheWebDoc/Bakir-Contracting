@@ -7,24 +7,40 @@ import { setPageMetadata } from "@/lib/seo";
 import bathroomImage from "@/assets/gallery/gallery-p-img35.webp";
 
 const services = [
-  "Full bathroom and ensuite renovations",
-  "Custom showers, tile, and tub surrounds",
-  "Vanity, cabinetry, countertop, and storage updates",
-  "Flooring, lighting, and ventilation improvements",
+  {
+    title: "Complete ensuite and washroom overhauls",
+    text: "Full remodels and layout reconfigurations tailored to your daily routine.",
+  },
+  {
+    title: "Custom walk-in showers",
+    text: "Discuss curbless designs, custom niches, built-in bench seating, and frameless glass enclosures.",
+  },
+  {
+    title: "Cabinetry and countertops",
+    text: "Space-saving floating vanities, dual-sink layouts, and durable stone surfaces.",
+  },
+  {
+    title: "Professional tile installation",
+    text: "Custom backsplashes, tub surrounds, and flooring options, including heated-floor planning.",
+  },
+  {
+    title: "Lighting and ventilation improvements",
+    text: "Plan modern lighting and moisture-control ventilation alongside any plumbing or electrical coordination your project requires.",
+  },
 ];
 
 const steps = [
   {
-    title: "Consultation and estimate",
-    text: "Talk through your goals, existing layout, priorities, and the work you want completed. Request an estimate based on the project scope.",
+    title: "On-site consultation and estimate",
+    text: "Assess your existing bathroom, discuss your goals, measure the space, and review an estimate based on the work planned.",
   },
   {
-    title: "Planning and selections",
-    text: "Review layout options, fixtures, tile, cabinetry, and other finish choices before construction begins.",
+    title: "Design and material selection",
+    text: "Finalize a functional layout and select durable, stylish finishes. Confirm any permitting requirements before construction begins.",
   },
   {
-    title: "Construction and walkthrough",
-    text: "Coordinate the renovation work, then review the finished space and any remaining details together.",
+    title: "Construction and reveal",
+    text: "Coordinate the build with attention to workmanship, a clean workspace, and communication. Finish with a walkthrough of your new bathroom and any remaining details.",
   },
 ];
 
@@ -50,7 +66,7 @@ export function SherwoodParkBathroomRenovations() {
   useEffect(() => {
     window.scrollTo(0, 0);
     setPageMetadata({
-      title: "Bathroom Renovations in Sherwood Park | Bakir Contracting",
+      title: "Bathroom Renovations Sherwood Park | Expert Remodeling by Bakir Contracting",
       description:
         "Plan your Sherwood Park bathroom renovation with Bakir Contracting. Explore custom ensuites, walk-in showers, tile, vanity upgrades, and full bathroom remodels.",
       path: "/bathroom-renovations-sherwood-park",
@@ -62,8 +78,8 @@ export function SherwoodParkBathroomRenovations() {
     <main className="w-full">
       <section className="relative overflow-hidden bg-foreground py-16 text-white md:py-24">
         <div className="absolute inset-0 bg-primary/5 pattern-grid" />
-        <div className="container relative z-10 mx-auto grid items-center gap-10 px-6 lg:grid-cols-2">
-          <div className="space-y-6">
+        <div className="container relative z-10 mx-auto grid grid-cols-1 items-center gap-10 px-6 lg:grid-cols-2">
+          <div className="min-w-0 space-y-6">
             <p className="font-display text-sm font-medium uppercase tracking-[0.2em] text-primary">
               Bathroom remodeling · Sherwood Park, Alberta
             </p>
@@ -71,14 +87,20 @@ export function SherwoodParkBathroomRenovations() {
               Bathroom Renovations{" "}
               <span className="text-primary">in Sherwood Park</span>
             </h1>
-            <p className="max-w-2xl text-lg leading-relaxed text-gray-300">
-              Plan a comfortable, practical bathroom around your home and daily
-              routine. Bakir Contracting works with homeowners on bathroom
-              remodels, ensuite updates, showers, tile, and finishing details.
+            <p className="text-xl font-medium leading-relaxed text-white">
+              Upgrade your daily routine with a beautifully functional,
+              expertly built space.
             </p>
-            <div className="flex flex-col gap-4 pt-2 sm:flex-row">
-              <Button size="lg" asChild>
-                <a href={`${import.meta.env.BASE_URL}contact`}>Request a free estimate</a>
+            <p className="max-w-2xl text-lg leading-relaxed text-gray-300">
+              A bathroom should be more than a utility room — it should be a
+              comfortable, practical space built around your family's daily
+              life. Bakir Contracting helps Sherwood Park homeowners plan
+              complete bathroom remodels, custom ensuite upgrades, and modern
+              washroom transformations.
+            </p>
+            <div className="flex flex-col gap-4 pt-2 sm:flex-row sm:flex-wrap">
+              <Button size="lg" asChild className="h-auto min-h-14 max-w-full whitespace-normal px-5 py-3 text-center">
+                <a href={`${import.meta.env.BASE_URL}contact`}>Get your free Sherwood Park estimate</a>
               </Button>
               <Button
                 size="lg"
@@ -105,20 +127,34 @@ export function SherwoodParkBathroomRenovations() {
       </section>
 
       <section className="bg-white py-16 md:py-20">
-        <div className="container mx-auto grid max-w-6xl gap-12 px-6 lg:grid-cols-[1fr_0.8fr]">
+        <div className="container mx-auto grid max-w-6xl grid-cols-1 gap-12 px-6 lg:grid-cols-[1fr_0.8fr]">
           <div>
             <p className="mb-3 font-display text-sm font-medium uppercase tracking-widest text-primary">
               Local bathroom remodeling
             </p>
             <h2 className="font-display text-3xl font-semibold text-foreground md:text-4xl">
-              Plan a bathroom that works for your Sherwood Park home
+              Bathroom remodeling for Sherwood Park homes
             </h2>
             <p className="mt-5 leading-relaxed text-muted-foreground">
-              Every renovation starts with the room you have and the changes
-              that matter most to you. Consider the layout, plumbing and
-              electrical locations, storage needs, moisture control, and the
-              finishes that will suit your household. A clear scope makes it
-              easier to compare options and plan the work.
+              Successful remodeling means coordinating the layout, plumbing,
+              electrical work, waterproofing, and custom tile details. Thoughtful
+              planning and careful installation help create a bathroom that
+              is comfortable to use and built to last.
+            </p>
+            <h3 className="mt-7 font-display text-xl font-semibold text-foreground">
+              Planned around your home and local conditions
+            </h3>
+            <p className="mt-3 leading-relaxed text-muted-foreground">
+              Whether you are updating an older layout in Broadmoor or Glen Allan,
+              or personalizing a home in Summerwood, start by reviewing the
+              existing plumbing, electrical layout, and ventilation. An unused
+              soaking tub might become a walk-in shower, while a dated vanity
+              can make way for more useful storage.
+            </p>
+            <p className="mt-4 leading-relaxed text-muted-foreground">
+              Alberta winters make ventilation and moisture management important
+              planning considerations. Discuss properly installed waterproofing,
+              durable tile, and fixtures that are practical to clean and maintain.
             </p>
             <p className="mt-4 leading-relaxed text-muted-foreground">
               Bakir Contracting serves homeowners in Sherwood Park and the
@@ -141,13 +177,16 @@ export function SherwoodParkBathroomRenovations() {
           </div>
           <div className="rounded-sm border border-border bg-background p-7">
             <h2 className="font-display text-2xl font-semibold text-foreground">
-              Bathroom renovation services
+              Our bathroom remodeling services
             </h2>
             <ul className="mt-6 space-y-4">
               {services.map((service) => (
-                <li key={service} className="flex items-start gap-3 text-muted-foreground">
+                <li key={service.title} className="flex items-start gap-3 text-muted-foreground">
                   <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-                  <span>{service}</span>
+                  <div>
+                    <h3 className="font-semibold text-foreground">{service.title}</h3>
+                    <p className="mt-1 text-sm leading-relaxed">{service.text}</p>
+                  </div>
                 </li>
               ))}
             </ul>
@@ -166,10 +205,14 @@ export function SherwoodParkBathroomRenovations() {
               What to expect
             </p>
             <h2 className="font-display text-3xl font-semibold text-foreground md:text-4xl">
-              A clear path from planning to the final walkthrough
+              Our three-step renovation process
             </h2>
+            <p className="mt-4 leading-relaxed text-muted-foreground">
+              We respect your time and your home. Clear planning helps you
+              understand what is happening at each stage of the build.
+            </p>
           </div>
-          <ol className="grid gap-6 md:grid-cols-3">
+          <ol className="grid grid-cols-1 gap-6 md:grid-cols-3">
             {steps.map((step, index) => (
               <li key={step.title} className="bg-white p-7 shadow-sm">
                 <span className="font-display text-3xl font-semibold text-primary">
@@ -214,7 +257,7 @@ export function SherwoodParkBathroomRenovations() {
       </section>
 
       <section className="bg-foreground py-16 text-white md:py-20" id="quote">
-        <div className="container mx-auto grid max-w-6xl items-start gap-10 px-6 lg:grid-cols-2">
+        <div className="container mx-auto grid max-w-6xl grid-cols-1 items-start gap-10 px-6 lg:grid-cols-2">
           <div className="space-y-5">
             <p className="font-display text-sm font-medium uppercase tracking-widest text-primary">
               Start with a conversation
@@ -223,15 +266,17 @@ export function SherwoodParkBathroomRenovations() {
               Ready to plan your Sherwood Park bathroom renovation?
             </h2>
             <p className="leading-relaxed text-gray-300">
-              Share what you would like to change and request an estimate for
-              your project.
+              If your bathroom no longer fits your family's needs, start by
+              exploring layout options, material choices, and a realistic
+              assessment of what is possible in your home. Share what you
+              would like to change and request an estimate for your project.
             </p>
             <a
               href="mailto:bakircontractingcorp@gmail.com"
-              className="inline-flex items-center gap-2 text-primary underline underline-offset-4"
+              className="inline-flex max-w-full items-center gap-2 text-primary underline underline-offset-4"
             >
-              Email bakircontractingcorp@gmail.com
-              <ArrowRight className="h-4 w-4" />
+              <span className="break-all">Email bakircontractingcorp@gmail.com</span>
+              <ArrowRight className="h-4 w-4 shrink-0" />
             </a>
           </div>
           <div className="rounded-sm bg-white p-6 text-foreground shadow-xl md:p-8">

@@ -285,18 +285,23 @@ export function BathroomRenovations() {
 
       <section className="bg-background py-12">
         <div className="container mx-auto px-6">
-          <div className="mx-auto flex max-w-4xl flex-col items-start justify-between gap-5 rounded-sm border border-border bg-white p-6 md:flex-row md:items-center md:p-8">
+          <div className="mx-auto max-w-4xl rounded-sm border border-border bg-white p-6 md:p-8">
             <div>
               <h2 className="font-display text-xl font-semibold text-foreground">
-                Planning a bathroom renovation in Sherwood Park?
+                Local bathroom renovation services
               </h2>
               <p className="mt-2 text-muted-foreground">
                 See local service details, planning notes, and answers to common questions.
               </p>
             </div>
-            <Button asChild className="shrink-0">
-              <Link href="/bathroom-renovations-sherwood-park">Sherwood Park bathroom renovations</Link>
-            </Button>
+            <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2">
+              <Button asChild className="h-auto min-h-12 whitespace-normal py-3 text-center">
+                <Link href="/bathroom-renovations-sherwood-park">Sherwood Park bathroom renovations</Link>
+              </Button>
+              <Button asChild className="h-auto min-h-12 whitespace-normal py-3 text-center">
+                <Link href="/bathroom-renovation-st-albert">St. Albert bathroom renovation</Link>
+              </Button>
+            </div>
           </div>
         </div>
       </section>

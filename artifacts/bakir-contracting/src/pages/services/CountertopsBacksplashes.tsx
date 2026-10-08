@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { QuoteForm } from "@/components/QuoteForm";
 import { CheckCircle2, Phone } from "lucide-react";
@@ -175,6 +176,25 @@ export function CountertopsBacksplashes() {
       </section>
 
       {/* Quote Form Section */}
+      <section className="bg-background py-10">
+        <div className="container mx-auto max-w-4xl px-6">
+          <h2 className="font-display text-2xl font-semibold text-foreground">
+            Planning a larger kitchen renovation?
+          </h2>
+          <p className="mt-3 leading-relaxed text-muted-foreground">
+            Explore layout changes, cabinetry, islands, and full remodels with our{" "}
+            <Link href="/kitchen-renovations-sherwood-park" className="font-medium text-primary underline underline-offset-4">
+              Sherwood Park kitchen renovation services
+            </Link>{" "}
+            or{" "}
+            <Link href="/kitchen-renovations-st-albert" className="font-medium text-primary underline underline-offset-4">
+              St. Albert kitchen renovation services
+            </Link>
+            .
+          </p>
+        </div>
+      </section>
+
       <section className="py-20 bg-background" id="quote">
         <div className="container mx-auto px-6">
           <div className="max-w-2xl mx-auto">

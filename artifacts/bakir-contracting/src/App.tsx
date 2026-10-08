@@ -16,6 +16,9 @@ import { Contact } from '@/pages/Contact';
 import { Blog } from '@/pages/Blog';
 import { BlogPost } from '@/pages/BlogPost';
 import { SherwoodParkBathroomRenovations } from '@/pages/SherwoodParkBathroomRenovations';
+import { StAlbertBathroomRenovation } from '@/pages/StAlbertBathroomRenovation';
+import { SherwoodParkKitchenRenovations } from '@/pages/SherwoodParkKitchenRenovations';
+import { StAlbertKitchenRenovations } from '@/pages/StAlbertKitchenRenovations';
 
 const queryClient = new QueryClient();
 
@@ -28,6 +31,9 @@ function Router() {
         <Route path="/services/countertops-backsplashes" component={CountertopsBacksplashes} />
         <Route path="/services/bathroom-renovations" component={BathroomRenovations} />
         <Route path="/bathroom-renovations-sherwood-park" component={SherwoodParkBathroomRenovations} />
+        <Route path="/bathroom-renovation-st-albert" component={StAlbertBathroomRenovation} />
+        <Route path="/kitchen-renovations-sherwood-park" component={SherwoodParkKitchenRenovations} />
+        <Route path="/kitchen-renovations-st-albert" component={StAlbertKitchenRenovations} />
         <Route path="/services/drywall-taping" component={DrywallTaping} />
         <Route path="/services/flooring-carpet" component={FlooringCarpet} />
         <Route path="/services/finishing-carpentry" component={FinishingCarpentry} />
