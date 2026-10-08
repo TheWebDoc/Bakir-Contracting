@@ -4,20 +4,20 @@ import ReactMarkdown from "react-markdown";
 import { Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { QuoteForm } from "@/components/QuoteForm";
-import { setPageMetadata } from "@/lib/seo";
+import { usePageMetadata } from "@/lib/seo";
 import bathroomImage from "@/assets/gallery/gallery-p-img35.webp";
 import content from "@/content/st-albert-bathroom-renovation.md?raw";
 
 export function StAlbertBathroomRenovation() {
-  useEffect(() => {
-    window.scrollTo(0, 0);
-    setPageMetadata({
+  usePageMetadata({
       title: "Bathroom Renovation St. Albert | Bakir Contracting",
       description:
         "Bathroom renovation in St. Albert by Bakir Contracting. Plan ensuite, family bathroom, shower, tile, and vanity updates tailored to your home and budget.",
       path: "/bathroom-renovation-st-albert",
       image: bathroomImage,
-    });
+  });
+  useEffect(() => {
+    window.scrollTo(0, 0);
   }, []);
 
   return (

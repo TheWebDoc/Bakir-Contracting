@@ -3,7 +3,7 @@ import { QuoteForm } from "@/components/QuoteForm";
 import { Button } from "@/components/ui/button";
 import { CheckCircle2, Star, Quote, Award, Clock, MessageCircle, Sparkles } from "lucide-react";
 import { Link } from "wouter";
-import { setPageMetadata } from "@/lib/seo";
+import { usePageMetadata } from "@/lib/seo";
 
 import heroBg from "@assets/generated_images/hero-basement.jpg";
 import serviceCarpentry from "@assets/generated_images/service-carpentry.jpg";
@@ -16,13 +16,13 @@ import realPainting from "@/assets/gallery/gallery-p-img40.webp";
 import beforeAfterKitchen from "@/assets/gallery/gallery-p-img2.webp";
 
 export function Home() {
-  useEffect(() => {
-    setPageMetadata({
+  usePageMetadata({
       title: "Home Renovations in Edmonton & Sherwood Park | Bakir Contracting",
       description:
         "Bakir Contracting provides kitchen, bathroom, basement, and full home renovations for homeowners in Edmonton and Sherwood Park.",
       path: "/",
-    });
+  });
+  useEffect(() => {
     if (!window.location.hash) {
       window.scrollTo(0, 0);
       return undefined;

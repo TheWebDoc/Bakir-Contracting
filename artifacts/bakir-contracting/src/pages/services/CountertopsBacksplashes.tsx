@@ -4,17 +4,17 @@ import { Button } from "@/components/ui/button";
 import { QuoteForm } from "@/components/QuoteForm";
 import { CheckCircle2, Phone } from "lucide-react";
 import countertopImg from "@/assets/gallery/gallery-p-img42.webp";
-import { setPageMetadata } from "@/lib/seo";
+import { usePageMetadata } from "@/lib/seo";
 
 export function CountertopsBacksplashes() {
-  useEffect(() => {
-    window.scrollTo(0, 0);
-    setPageMetadata({
+  usePageMetadata({
       title: "Quartz & Granite Countertops | Edmonton & Sherwood Park",
       description:
         "Bakir Contracting installs quartz and granite countertops with coordinated backsplash finishing for kitchens in Edmonton and Sherwood Park.",
       path: "/services/countertops-backsplashes",
-    });
+  });
+  useEffect(() => {
+    window.scrollTo(0, 0);
   }, []);
 
   return (

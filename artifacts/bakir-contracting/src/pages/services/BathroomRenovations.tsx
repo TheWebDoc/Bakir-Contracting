@@ -4,17 +4,17 @@ import { QuoteForm } from "@/components/QuoteForm";
 import { CheckCircle2, Phone } from "lucide-react";
 import { Link } from "wouter";
 import bathroomImg from "@/assets/gallery/gallery-p-img35.webp";
-import { setPageMetadata } from "@/lib/seo";
+import { usePageMetadata } from "@/lib/seo";
 
 export function BathroomRenovations() {
-  useEffect(() => {
-    window.scrollTo(0, 0);
-    setPageMetadata({
+  usePageMetadata({
       title: "Bathroom Renovations in Edmonton & Sherwood Park | Bakir Contracting",
       description:
         "Create a more functional bathroom with Bakir Contracting’s renovation, tile, shower, fixture, and finishing services in Edmonton and Sherwood Park.",
       path: "/services/bathroom-renovations",
-    });
+  });
+  useEffect(() => {
+    window.scrollTo(0, 0);
   }, []);
 
   return (

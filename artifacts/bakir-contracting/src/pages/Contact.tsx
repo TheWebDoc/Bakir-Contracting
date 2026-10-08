@@ -1,16 +1,16 @@
 import { useEffect } from "react";
 import { QuoteForm } from "@/components/QuoteForm";
 import { Phone, Mail, MapPin, Clock, CheckCircle2 } from "lucide-react";
-import { setPageMetadata } from "@/lib/seo";
+import { usePageMetadata } from "@/lib/seo";
 
 export function Contact() {
-  useEffect(() => {
-    setPageMetadata({
+  usePageMetadata({
       title: "Request a Renovation Consultation | Bakir Contracting",
       description:
         "Contact Bakir Contracting to discuss your Edmonton or Sherwood Park kitchen, bathroom, basement, or full home renovation project.",
       path: "/contact",
-    });
+  });
+  useEffect(() => {
     window.scrollTo(0, 0);
   }, []);
 

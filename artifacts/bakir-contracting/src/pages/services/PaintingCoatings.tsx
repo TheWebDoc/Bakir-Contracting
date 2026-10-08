@@ -3,17 +3,17 @@ import { Button } from "@/components/ui/button";
 import { QuoteForm } from "@/components/QuoteForm";
 import { CheckCircle2, Phone } from "lucide-react";
 import paintingImg from "@/assets/gallery/gallery-p-img38.webp";
-import { setPageMetadata } from "@/lib/seo";
+import { usePageMetadata } from "@/lib/seo";
 
 export function PaintingCoatings() {
-  useEffect(() => {
-    window.scrollTo(0, 0);
-    setPageMetadata({
+  usePageMetadata({
       title: "Interior Painting & Cabinet Refinishing | Edmonton",
       description:
         "Refresh your home with interior and exterior painting, coatings, and cabinet refinishing from Bakir Contracting in Edmonton and Sherwood Park.",
       path: "/services/painting-coatings",
-    });
+  });
+  useEffect(() => {
+    window.scrollTo(0, 0);
   }, []);
 
   return (

@@ -3,7 +3,7 @@ import { Link } from "wouter";
 import { Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { QuoteForm } from "@/components/QuoteForm";
-import { setPageMetadata } from "@/lib/seo";
+import { usePageMetadata } from "@/lib/seo";
 import kitchenImage from "@/assets/gallery/gallery-p-img2.webp";
 
 const services = [
@@ -14,14 +14,14 @@ const services = [
 ];
 
 export function KitchenRenovations() {
-  useEffect(() => {
-    window.scrollTo(0, 0);
-    setPageMetadata({
+  usePageMetadata({
       title: "Kitchen Renovations in Edmonton | Bakir Contracting",
       description: "Plan kitchen renovations in Edmonton and surrounding areas with Bakir Contracting. Explore layouts, cabinetry, countertops, storage, lighting, and finishing.",
       path: "/services/kitchen-renovations",
       image: kitchenImage,
-    });
+  });
+  useEffect(() => {
+    window.scrollTo(0, 0);
   }, []);
 
   return (

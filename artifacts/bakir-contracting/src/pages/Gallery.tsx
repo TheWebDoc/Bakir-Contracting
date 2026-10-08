@@ -2,7 +2,7 @@ import { useEffect, useState, useCallback } from "react";
 import { Button } from "@/components/ui/button";
 import { QuoteForm } from "@/components/QuoteForm";
 import { Phone, X, ChevronLeft, ChevronRight } from "lucide-react";
-import { setPageMetadata } from "@/lib/seo";
+import { usePageMetadata } from "@/lib/seo";
 
 const imageModules = import.meta.glob("../assets/gallery/*", {
   eager: true,
@@ -20,14 +20,14 @@ const images = Object.entries(imageModules)
 export function Gallery() {
   const [lightbox, setLightbox] = useState<number | null>(null);
 
-  useEffect(() => {
-    window.scrollTo(0, 0);
-    setPageMetadata({
+  usePageMetadata({
       title: "Renovation Project Gallery | Bakir Contracting",
       description:
         "Browse real kitchen, bathroom, basement, flooring, tile, painting, and finishing projects completed by Bakir Contracting.",
       path: "/gallery",
-    });
+  });
+  useEffect(() => {
+    window.scrollTo(0, 0);
   }, []);
 
   const close = useCallback(() => setLightbox(null), []);

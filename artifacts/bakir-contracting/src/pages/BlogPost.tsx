@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button";
 import { QuoteForm } from "@/components/QuoteForm";
 import { ArrowLeft, Phone } from "lucide-react";
 import NotFound from "@/pages/not-found";
-import { setPageMetadata } from "@/lib/seo";
+import { usePageMetadata } from "@/lib/seo";
 import redirects from "@/lib/legacy-redirects.json";
 import { resolveSiteLink } from "@/lib/site-links";
 
@@ -17,16 +17,14 @@ export function BlogPost() {
   const [, params] = useRoute("/blog/:slug");
   const post = params ? getPost(params.slug) : undefined;
 
-  useEffect(() => {
-    window.scrollTo(0, 0);
-    if (post) {
-      setPageMetadata({
+  usePageMetadata(post ? {
         title: post.seoTitle ?? `${post.title} | Bakir Contracting`,
         description: post.metaDescription ?? post.excerpt,
         path: `/blog/${post.slug}`,
         type: "article",
-      });
-    }
+  } : undefined);
+  useEffect(() => {
+    window.scrollTo(0, 0);
   }, [post]);
 
   if (!post) return <NotFound />;

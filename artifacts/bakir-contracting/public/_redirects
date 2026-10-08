@@ -28,19 +28,21 @@
 /process /#process 301
 /reviews /#reviews 301
 
-# Preserve the SPA routes that also use one path segment
-/bathroom-renovations-sherwood-park /index.html 200
-/bathroom-renovation-st-albert /index.html 200
-/kitchen-renovations-sherwood-park /index.html 200
-/kitchen-renovations-st-albert /index.html 200
+# Preserve canonical pages that also use one path segment
+/bathroom-renovations-sherwood-park /bathroom-renovations-sherwood-park/index.html 200
+/bathroom-renovation-st-albert /bathroom-renovation-st-albert/index.html 200
+/kitchen-renovations-sherwood-park /kitchen-renovations-sherwood-park/index.html 200
+/kitchen-renovations-st-albert /kitchen-renovations-st-albert/index.html 200
 /index.html /index.html 200
-/gallery /index.html 200
-/contact /index.html 200
-/blog /index.html 200
+/gallery /gallery/index.html 200
+/contact /contact/index.html 200
+/blog /blog/index.html 200
 /favicon.svg /favicon.svg 200
 /robots.txt /robots.txt 200
 /sitemap.xml /sitemap.xml 200
 /google47601e753ee33a88.html /google47601e753ee33a88.html 200
+
+# Prerendered canonical pages
 
 # Old blog posts previously lived at the site root
 /:slug /blog/:slug 301

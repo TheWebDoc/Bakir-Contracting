@@ -122,7 +122,7 @@ assert.ok(sitemapRule >= 0 && sitemapRule < genericIndex, "Netlify must serve si
 assert.match(read("public/_headers"), /^\/sitemap\.xml\r?\n\s+Content-Type: application\/xml; charset=UTF-8\s*$/m);
 for (const route of routes) {
   if (!/^\/[^/]+$/.test(route)) continue;
-  const index = rules.findIndex(([from, to, status]) => from === route && to === "/index.html" && status === "200");
+  const index = rules.findIndex(([from, to, status]) => from === route && to === `${route}/index.html` && status === "200");
   assert.ok(index >= 0 && index < genericIndex, `Netlify must preserve ${route} before its legacy blog rule`);
 }
 for (const slug of blogSlugs) {

@@ -3,17 +3,17 @@ import { Button } from "@/components/ui/button";
 import { QuoteForm } from "@/components/QuoteForm";
 import { CheckCircle2, Phone } from "lucide-react";
 import flooringImg from "@/assets/gallery/gallery-p-img45.webp";
-import { setPageMetadata } from "@/lib/seo";
+import { usePageMetadata } from "@/lib/seo";
 
 export function FlooringCarpet() {
-  useEffect(() => {
-    window.scrollTo(0, 0);
-    setPageMetadata({
+  usePageMetadata({
       title: "Flooring Installation | Vinyl Plank, Laminate & Tile",
       description:
         "Bakir Contracting installs vinyl plank, laminate, tile, and carpet flooring for Edmonton and Sherwood Park renovation projects.",
       path: "/services/flooring-carpet",
-    });
+  });
+  useEffect(() => {
+    window.scrollTo(0, 0);
   }, []);
 
   return (

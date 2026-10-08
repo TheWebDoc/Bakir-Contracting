@@ -3,17 +3,17 @@ import { Button } from "@/components/ui/button";
 import { QuoteForm } from "@/components/QuoteForm";
 import { CheckCircle2, Phone } from "lucide-react";
 import carpentryImg from "@assets/generated_images/service-trim-carpentry.jpg";
-import { setPageMetadata } from "@/lib/seo";
+import { usePageMetadata } from "@/lib/seo";
 
 export function FinishingCarpentry() {
-  useEffect(() => {
-    window.scrollTo(0, 0);
-    setPageMetadata({
+  usePageMetadata({
       title: "Finishing Carpentry | Trim, Doors & Custom Details",
       description:
         "Add the final details to your renovation with trim, doors, mantles, islands, and finishing carpentry from Bakir Contracting in Edmonton and Sherwood Park.",
       path: "/services/finishing-carpentry",
-    });
+  });
+  useEffect(() => {
+    window.scrollTo(0, 0);
   }, []);
 
   return (

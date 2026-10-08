@@ -4,20 +4,20 @@ import ReactMarkdown from "react-markdown";
 import { Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { QuoteForm } from "@/components/QuoteForm";
-import { setPageMetadata } from "@/lib/seo";
+import { usePageMetadata } from "@/lib/seo";
 import kitchenImage from "@/assets/gallery/gallery-p-img2.webp";
 import content from "@/content/st-albert-kitchen-renovations.md?raw";
 
 export function StAlbertKitchenRenovations() {
-  useEffect(() => {
-    window.scrollTo(0, 0);
-    setPageMetadata({
+  usePageMetadata({
       title: "Kitchen Renovations in St. Albert | Bakir Contracting",
       description:
         "Plan your St. Albert kitchen renovation with Bakir Contracting. Explore layout updates, cabinetry, islands, countertops, lighting, and full kitchen remodels.",
       path: "/kitchen-renovations-st-albert",
       image: kitchenImage,
-    });
+  });
+  useEffect(() => {
+    window.scrollTo(0, 0);
   }, []);
 
   return (

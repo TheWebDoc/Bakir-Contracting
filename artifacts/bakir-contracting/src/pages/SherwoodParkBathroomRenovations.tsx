@@ -3,7 +3,7 @@ import { Link } from "wouter";
 import { ArrowRight, CheckCircle2, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { QuoteForm } from "@/components/QuoteForm";
-import { setPageMetadata } from "@/lib/seo";
+import { usePageMetadata } from "@/lib/seo";
 import bathroomImage from "@/assets/gallery/gallery-p-img35.webp";
 
 const services = [
@@ -63,15 +63,15 @@ const faqs = [
 ];
 
 export function SherwoodParkBathroomRenovations() {
-  useEffect(() => {
-    window.scrollTo(0, 0);
-    setPageMetadata({
+  usePageMetadata({
       title: "Bathroom Renovations Sherwood Park | Expert Remodeling by Bakir Contracting",
       description:
         "Plan your Sherwood Park bathroom renovation with Bakir Contracting. Explore custom ensuites, walk-in showers, tile, vanity upgrades, and full bathroom remodels.",
       path: "/bathroom-renovations-sherwood-park",
       image: bathroomImage,
-    });
+  });
+  useEffect(() => {
+    window.scrollTo(0, 0);
   }, []);
 
   return (
