@@ -4,6 +4,7 @@ interface PageMetadata {
   title: string;
   description: string;
   path: string;
+  image?: string;
   type?: "website" | "article";
   noindex?: boolean;
 }
@@ -18,7 +19,7 @@ function setMeta(attribute: "name" | "property", key: string, content: string) {
   element.setAttribute("content", content);
 }
 
-export function setPageMetadata({ title, description, path, type = "website", noindex = false }: PageMetadata) {
+export function setPageMetadata({ title, description, path, image, type = "website", noindex = false }: PageMetadata) {
   const canonicalUrl = `${SITE_URL}${path === "/" ? "/" : path.replace(/\/$/, "")}`;
 
   document.title = title;
@@ -30,6 +31,14 @@ export function setPageMetadata({ title, description, path, type = "website", no
   setMeta("property", "og:url", canonicalUrl);
   setMeta("name", "twitter:title", title);
   setMeta("name", "twitter:description", description);
+  if (image) {
+    const imageUrl = new URL(image, SITE_URL).href;
+    setMeta("property", "og:image", imageUrl);
+    setMeta("name", "twitter:image", imageUrl);
+  } else {
+    document.querySelector('meta[property="og:image"]')?.remove();
+    document.querySelector('meta[name="twitter:image"]')?.remove();
+  }
 
   let canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
   if (!canonical) {

@@ -29,6 +29,7 @@
 /reviews /#reviews 301
 
 # Preserve the SPA routes that also use one path segment
+/bathroom-renovations-sherwood-park /index.html 200
 /index.html /index.html 200
 /gallery /index.html 200
 /contact /index.html 200

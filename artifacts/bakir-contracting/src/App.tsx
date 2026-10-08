@@ -15,6 +15,7 @@ import { Gallery } from '@/pages/Gallery';
 import { Contact } from '@/pages/Contact';
 import { Blog } from '@/pages/Blog';
 import { BlogPost } from '@/pages/BlogPost';
+import { SherwoodParkBathroomRenovations } from '@/pages/SherwoodParkBathroomRenovations';
 
 const queryClient = new QueryClient();
 
@@ -26,6 +27,7 @@ function Router() {
         <Route path="/services/general-contracting" component={GeneralContracting} />
         <Route path="/services/countertops-backsplashes" component={CountertopsBacksplashes} />
         <Route path="/services/bathroom-renovations" component={BathroomRenovations} />
+        <Route path="/bathroom-renovations-sherwood-park" component={SherwoodParkBathroomRenovations} />
         <Route path="/services/drywall-taping" component={DrywallTaping} />
         <Route path="/services/flooring-carpet" component={FlooringCarpet} />
         <Route path="/services/finishing-carpentry" component={FinishingCarpentry} />

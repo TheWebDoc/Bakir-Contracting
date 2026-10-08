@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { QuoteForm } from "@/components/QuoteForm";
 import { CheckCircle2, Phone } from "lucide-react";
+import { Link } from "wouter";
 import bathroomImg from "@/assets/gallery/gallery-p-img35.webp";
 import { setPageMetadata } from "@/lib/seo";
 
@@ -278,6 +279,24 @@ export function BathroomRenovations() {
                 With our commitment to quality and customer satisfaction, we're Edmonton's trusted choice for bathroom remodeling. Whether you're upgrading a small bathroom or creating a luxury retreat, we have the expertise to bring your vision to life.
               </p>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-background py-12">
+        <div className="container mx-auto px-6">
+          <div className="mx-auto flex max-w-4xl flex-col items-start justify-between gap-5 rounded-sm border border-border bg-white p-6 md:flex-row md:items-center md:p-8">
+            <div>
+              <h2 className="font-display text-xl font-semibold text-foreground">
+                Planning a bathroom renovation in Sherwood Park?
+              </h2>
+              <p className="mt-2 text-muted-foreground">
+                See local service details, planning notes, and answers to common questions.
+              </p>
+            </div>
+            <Button asChild className="shrink-0">
+              <Link href="/bathroom-renovations-sherwood-park">Sherwood Park bathroom renovations</Link>
+            </Button>
           </div>
         </div>
       </section>
