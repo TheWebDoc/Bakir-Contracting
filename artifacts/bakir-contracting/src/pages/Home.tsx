@@ -104,7 +104,7 @@ export function Home() {
               Home Renovations Built Around How You Live
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Bakir Contracting helps homeowners in Edmonton and Sherwood Park improve the spaces they use every day. From kitchens and bathrooms to finished basements and coordinated whole-home renovations, we combine thoughtful planning, trusted trades, and careful finishing to create homes that feel more functional and more like your own. We guide each project from the initial consultation and design discussion through budgeting, construction, and the final walkthrough.
+              Bakir Contracting helps homeowners in Edmonton and Sherwood Park improve the spaces they use every day. From kitchens and bathrooms to finished basements and coordinated whole-home renovations, we combine thoughtful planning, trusted trades, and careful finishing to create homes that feel more functional and more like your own. We guide each project from the initial consultation and design planning through a clear estimate and budget, scheduling, coordinated construction, and the final walkthrough.
             </p>
           </div>
 
@@ -219,7 +219,7 @@ export function Home() {
                 See the Difference Careful Planning Makes
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Before-and-after transformations show how the right layout, materials, and installation plan can change the way a home feels. Browse Bakir Contracting’s project gallery for kitchen, bathroom, flooring, basement, and finishing work completed for Edmonton-area homeowners.
+                See a real before-and-after kitchen transformation, then explore local project photos of kitchen, bathroom, flooring, basement, and finishing work completed for Edmonton-area homeowners.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Button asChild size="lg">
