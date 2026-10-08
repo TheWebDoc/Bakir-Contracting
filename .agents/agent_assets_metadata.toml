@@ -54,3 +54,17 @@ mtime_ms = 1791419903885
 storage_uri = "gcs://replit-rams-assets-kirk/rams/assets/repl:fade2eab-adcb-4a44-b4cd-ba83e7b03c88/82d7ffc4-dcf5-487d-8961-98851e4bde2c/e7e57812-41f0-4296-806a-787105372be8"
 storage_version_token = "1791419911028664"
 content_type = "application/octet-stream"
+
+[[outputs]]
+id = "l9-VQODTJ-1amDY3sTxbx"
+uri = "file://exports/bakir-contracting-netlify-latest.zip"
+type = "unspecified"
+title = "Bakir Contracting — Netlify ZIP"
+description = "Ready-to-upload website build with the new blog, four location pages, kitchen service page, corrected redirects, sitemap, and search-friendly HTML."
+logical_id = "ab6aed1a-03a9-4313-bbd5-76e990d456d9"
+content_hash = "sha256:f1210f86c3da55a729e0827cc322a8c663a6757286a2da373cc2e5b94ceb90bc"
+size = 13906054
+mtime_ms = 1791423521782
+storage_uri = "gcs://replit-rams-assets-kirk/rams/assets/repl:fade2eab-adcb-4a44-b4cd-ba83e7b03c88/ab6aed1a-03a9-4313-bbd5-76e990d456d9/9d16d44f-4eae-424e-b38e-e93a94e2c1c5"
+storage_version_token = "1791423527655256"
+content_type = "application/octet-stream"
