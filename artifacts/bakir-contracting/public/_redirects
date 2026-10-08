@@ -39,6 +39,7 @@
 /blog /index.html 200
 /favicon.svg /favicon.svg 200
 /robots.txt /robots.txt 200
+/sitemap.xml /sitemap.xml 200
 /google47601e753ee33a88.html /google47601e753ee33a88.html 200
 
 # Old blog posts previously lived at the site root

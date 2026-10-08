@@ -3,25 +3,15 @@ import { readFileSync, readdirSync, statSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import ts from "typescript";
+import { getSitePages, renderSitemap } from "./site-pages.mjs";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 const read = (file) => readFileSync(path.join(root, file), "utf8");
 const aliases = JSON.parse(read("src/lib/legacy-redirects.json"));
-const originalPosts = JSON.parse(read("src/content/blog-posts.json"));
+const site = getSitePages();
 const contentFiles = readdirSync(path.join(root, "src/content"))
   .filter((name) => /\.(json|ts|md)$/.test(name));
-const slugs = originalPosts.map((post) => post.slug);
-for (const file of contentFiles.filter((file) => file.endsWith(".ts"))) {
-  for (const match of read(`src/content/${file}`).matchAll(/slug:\s*["']([^"']+)["']/g)) {
-    slugs.push(match[1]);
-  }
-}
-assert.equal(new Set(slugs).size, slugs.length, "Blog URLs must be unique");
-const blogSlugs = new Set(slugs);
-const routes = new Set(
-  [...read("src/App.tsx").matchAll(/<Route\s+path=["']([^"']+)["']/g)]
-    .map((match) => match[1]).filter((route) => !route.includes(":")),
-);
+const { routes, blogSlugs } = site;
 const rules = read("public/_redirects").split(/\r?\n/)
   .map((line) => line.trim()).filter((line) => line && !line.startsWith("#"))
   .map((line) => line.split(/\s+/));
@@ -47,7 +37,7 @@ const visited = new Set();
 function checkLink(href, source) {
   const resolved = resolveSiteLink(href, options);
   if (resolved.external || /^(mailto:|tel:|#)/i.test(resolved.href)) return;
-  const url = new URL(resolved.href, "https://bakircontracting.com");
+  const url = new URL(resolved.href, site.siteUrl);
   const pathname = url.pathname.replace(/\/+$/, "") || "/";
   const isBlog = pathname.startsWith("/blog/") && blogSlugs.has(pathname.slice(6));
   const isPublicFile = statPublicFile(pathname);
@@ -108,6 +98,28 @@ function scanSource(directory) {
 scanSource(path.join(root, "src"));
 
 const genericIndex = rules.findIndex(([from]) => from === "/:slug");
+assert.ok(genericIndex >= 0, "The legacy blog redirect must remain in place");
+const sitemap = read("public/sitemap.xml");
+assert.equal(sitemap, renderSitemap(site), "Sitemap is stale or invalid; run pnpm generate:sitemap");
+const sitemapUrls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
+assert.equal(new Set(sitemapUrls).size, site.pages.length, "Sitemap must list every canonical page exactly once");
+for (const destination of sitemapUrls) {
+  const url = new URL(destination);
+  assert.equal(url.origin, site.siteUrl, `Noncanonical sitemap domain: ${destination}`);
+  assert.ok(!url.search && !url.hash, `Sitemap cannot include query strings or fragments: ${destination}`);
+  const pathname = url.pathname;
+  assert.ok(routes.has(pathname) || (pathname.startsWith("/blog/") && blogSlugs.has(pathname.slice(6))),
+    `Sitemap destination has no page: ${destination}`);
+  assert.equal(canonicalSitePath(pathname, aliases, blogSlugs), pathname,
+    `Sitemap must not list a legacy redirect: ${destination}`);
+  assert.ok(!Object.hasOwn(explicitRedirects, pathname), `Sitemap URL redirects: ${destination}`);
+  checkLink(destination, "sitemap");
+}
+assert.match(read("public/robots.txt"), new RegExp(`^Sitemap: ${site.siteUrl.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}/sitemap\\.xml\\s*$`, "m"));
+const sitemapRule = rules.findIndex(([from, to, status]) =>
+  from === "/sitemap.xml" && to === "/sitemap.xml" && status === "200");
+assert.ok(sitemapRule >= 0 && sitemapRule < genericIndex, "Netlify must serve sitemap.xml before its legacy blog redirect");
+assert.match(read("public/_headers"), /^\/sitemap\.xml\r?\n\s+Content-Type: application\/xml; charset=UTF-8\s*$/m);
 for (const route of routes) {
   if (!/^\/[^/]+$/.test(route)) continue;
   const index = rules.findIndex(([from, to, status]) => from === route && to === "/index.html" && status === "200");
@@ -146,4 +158,4 @@ for (const [input, href, external] of cases) {
 assert.equal(resolveSiteLink("/bathrooms/", { ...options, basePath: "/bakir-contracting/" }).href, "/bakir-contracting/services/bathroom-renovations");
 assert.equal(resolveSiteLink("/about?x=1#reviews", options).href, "/?x=1#reviews");
 assert.equal(failures.length, 0, `Broken internal links:\n${failures.join("\n")}`);
-console.log(`Link audit passed: ${routes.size + blogSlugs.size} public pages, ${checked} link references, ${visited.size} destinations, ${Object.keys(aliases).length} synchronized redirects, ${cases.length + 2} resolver regression cases.`);
+console.log(`Link audit passed: ${routes.size + blogSlugs.size} public pages, ${sitemapUrls.length} canonical sitemap destinations, ${checked} link references, ${visited.size} destinations, ${Object.keys(aliases).length} synchronized redirects, ${cases.length + 2} resolver regression cases.`);
