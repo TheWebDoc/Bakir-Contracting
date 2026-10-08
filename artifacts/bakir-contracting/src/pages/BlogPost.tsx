@@ -8,6 +8,10 @@ import { QuoteForm } from "@/components/QuoteForm";
 import { ArrowLeft, Phone } from "lucide-react";
 import NotFound from "@/pages/not-found";
 import { setPageMetadata } from "@/lib/seo";
+import redirects from "@/lib/legacy-redirects.json";
+import { resolveSiteLink } from "@/lib/site-links";
+
+const blogSlugs = new Set(blogPosts.map((post) => post.slug));
 
 export function BlogPost() {
   const [, params] = useRoute("/blog/:slug");
@@ -65,29 +69,13 @@ export function BlogPost() {
               components={{
                 img: () => null,
                 a: ({ href, children }) => {
-                  const h = href ?? "#";
-                  if (/^(mailto:|tel:|#)/.test(h)) {
-                    return <a href={h} className="text-primary">{children}</a>;
-                  }
-                  let url: URL | undefined;
-                  try {
-                    url = new URL(h, "https://bakircontracting.com");
-                  } catch {
-                    // An invalid link must not prevent the article from rendering.
-                  }
-                  if (url && /^https?:$/.test(url.protocol) && url.hostname.replace(/^www\./, "") === "bakircontracting.com") {
-                    // Preserve destinations and let Netlify resolve legacy routes.
-                    return (
-                      <a
-                        href={`${import.meta.env.BASE_URL}${url.pathname.replace(/^\//, "")}${url.search}${url.hash}`}
-                        className="text-primary"
-                      >
-                        {children}
-                      </a>
-                    );
-                  }
+                  const link = resolveSiteLink(href ?? "#", {
+                    basePath: import.meta.env.BASE_URL,
+                    redirects,
+                    blogSlugs,
+                  });
                   return (
-                    <a href={h} target="_blank" rel="noopener noreferrer" className="text-primary">
+                    <a href={link.href} target={link.external ? "_blank" : undefined} rel={link.external ? "noopener noreferrer" : undefined} className="text-primary">
                       {children}
                     </a>
                   );

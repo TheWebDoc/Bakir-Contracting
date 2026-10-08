@@ -2,7 +2,7 @@
 /contact-us /contact 301
 /bathrooms /services/bathroom-renovations 301
 /bathroom-renovation /services/bathroom-renovations 301
-/bathroom-renovation-in-sherwood-park /services/bathroom-renovations 301
+/bathroom-renovation-in-sherwood-park /bathroom-renovations-sherwood-park 301
 /countertop-backsplash /services/countertops-backsplashes 301
 /kitchen-countertops-backsplash /services/countertops-backsplashes 301
 /kitchen-countertop-and-backsplash-installation-in-edmonton /services/countertops-backsplashes 301
@@ -19,10 +19,10 @@
 /general-contracting /services/general-contracting 301
 /general-contractor-in-sherwood-park /services/general-contracting 301
 /painting /services/painting-coatings 301
-/kitchen-renovation /services/countertops-backsplashes 301
+/kitchen-renovation /services/kitchen-renovations 301
 /kitchen-renovation-contractors-edmonton /blog/kitchen-renovation-contractors-edmonton 301
-/basement-development-experts /services/general-contracting 301
-/why-choose-us-for-basement-development /services/general-contracting 301
+/basement-development-experts /blog/basement-development-experts 301
+/why-choose-us-for-basement-development /blog/why-choose-us-for-basement-development 301
 /about /#story 301
 /our-story /#story 301
 /process /#process 301

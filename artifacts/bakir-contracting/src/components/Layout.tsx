@@ -34,6 +34,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
     ["Blog", "/blog"],
     ["Contact", "/contact"],
     ["General Contracting", "/services/general-contracting"],
+    ["Kitchen Renovations", "/services/kitchen-renovations"],
     ["Countertops & Backsplashes", "/services/countertops-backsplashes"],
     ["Bathroom Renovations", "/services/bathroom-renovations"],
     ["Drywall & Taping", "/services/drywall-taping"],
@@ -105,6 +106,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
               >
                 {[
                   ["General Contracting", "/services/general-contracting"],
+                  ["Kitchen Renovations", "/services/kitchen-renovations"],
                   ["Countertops & Backsplashes", "/services/countertops-backsplashes"],
                   ["Bathroom Renovations", "/services/bathroom-renovations"],
                   ["Drywall & Taping", "/services/drywall-taping"],
@@ -195,6 +197,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
             <h4 className="font-display text-lg font-medium tracking-widest uppercase mb-6 text-white border-b border-white/10 pb-2">Our Services</h4>
             <ul className="space-y-3 text-sm text-gray-400">
               <li><Link href="/services/general-contracting" className="hover:text-primary transition-colors">General Contracting</Link></li>
+              <li><Link href="/services/kitchen-renovations" className="hover:text-primary transition-colors">Kitchen Renovations</Link></li>
               <li><Link href="/services/countertops-backsplashes" className="hover:text-primary transition-colors">Countertops & Backsplashes</Link></li>
               <li><Link href="/services/bathroom-renovations" className="hover:text-primary transition-colors">Bathroom Renovations</Link></li>
               <li><Link href="/services/drywall-taping" className="hover:text-primary transition-colors">Drywall & Taping</Link></li>

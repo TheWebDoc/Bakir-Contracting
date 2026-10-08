@@ -1,2 +1,3 @@
 - [Scraping bakircontracting.com](bakircontracting-scraping.md) — Cloudflare blocks curl/HTML fetch; use webFetch for text, browser-header fetch for wp-content images (served as webp).
 - [Marketing draft accuracy](marketing-draft-accuracy.md) — preserve supplied copy, but hold unfinished warranty terms and unconfirmed licensing or permit guarantees for owner confirmation.
+- [Netlify publishing](netlify-publishing.md) — the live site uses manual Netlify uploads; changes in the preview are not production updates.

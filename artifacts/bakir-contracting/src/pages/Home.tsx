@@ -25,6 +25,12 @@ export function Home() {
     });
     if (!window.location.hash) {
       window.scrollTo(0, 0);
+      return undefined;
+    } else {
+      const frame = requestAnimationFrame(() => {
+        document.getElementById(window.location.hash.slice(1))?.scrollIntoView();
+      });
+      return () => cancelAnimationFrame(frame);
     }
   }, []);
 
@@ -112,7 +118,7 @@ export function Home() {
             <RenovationSpecialtyCard
               title="Kitchen Renovations"
               description="Improve your kitchen with better storage, practical layouts, quartz or granite countertops, backsplash installation, lighting, and detailed finishing."
-              link="/services/countertops-backsplashes"
+              link="/services/kitchen-renovations"
             />
             <RenovationSpecialtyCard
               title="Full Home Renovations"

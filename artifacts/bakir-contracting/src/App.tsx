@@ -1,6 +1,6 @@
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { Toaster } from '@/components/ui/toaster';
-import NotFound from '@/pages/not-found';
+import { LegacyRouteFallback } from '@/components/LegacyRouteFallback';
 import { Home } from '@/pages/Home';
 import { Layout } from '@/components/Layout';
 import { Route, Switch, Router as WouterRouter } from 'wouter';
@@ -19,6 +19,7 @@ import { SherwoodParkBathroomRenovations } from '@/pages/SherwoodParkBathroomRen
 import { StAlbertBathroomRenovation } from '@/pages/StAlbertBathroomRenovation';
 import { SherwoodParkKitchenRenovations } from '@/pages/SherwoodParkKitchenRenovations';
 import { StAlbertKitchenRenovations } from '@/pages/StAlbertKitchenRenovations';
+import { KitchenRenovations } from '@/pages/services/KitchenRenovations';
 
 const queryClient = new QueryClient();
 
@@ -28,6 +29,7 @@ function Router() {
       <Switch>
         <Route path="/" component={Home} />
         <Route path="/services/general-contracting" component={GeneralContracting} />
+        <Route path="/services/kitchen-renovations" component={KitchenRenovations} />
         <Route path="/services/countertops-backsplashes" component={CountertopsBacksplashes} />
         <Route path="/services/bathroom-renovations" component={BathroomRenovations} />
         <Route path="/bathroom-renovations-sherwood-park" component={SherwoodParkBathroomRenovations} />
@@ -42,7 +44,7 @@ function Router() {
         <Route path="/contact" component={Contact} />
         <Route path="/blog" component={Blog} />
         <Route path="/blog/:slug" component={BlogPost} />
-        <Route component={NotFound} />
+        <Route component={LegacyRouteFallback} />
       </Switch>
     </Layout>
   );
