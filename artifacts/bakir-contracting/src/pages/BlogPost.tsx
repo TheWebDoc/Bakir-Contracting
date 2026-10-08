@@ -66,10 +66,22 @@ export function BlogPost() {
                 img: () => null,
                 a: ({ href, children }) => {
                   const h = href ?? "#";
-                  if (h.startsWith("https://bakircontracting.com")) {
-                    // keep internal links on the new site where possible
+                  if (/^(mailto:|tel:|#)/.test(h)) {
+                    return <a href={h} className="text-primary">{children}</a>;
+                  }
+                  let url: URL | undefined;
+                  try {
+                    url = new URL(h, "https://bakircontracting.com");
+                  } catch {
+                    // An invalid link must not prevent the article from rendering.
+                  }
+                  if (url && /^https?:$/.test(url.protocol) && url.hostname.replace(/^www\./, "") === "bakircontracting.com") {
+                    // Preserve destinations and let Netlify resolve legacy routes.
                     return (
-                      <a href={`${import.meta.env.BASE_URL}contact`} className="text-primary">
+                      <a
+                        href={`${import.meta.env.BASE_URL}${url.pathname.replace(/^\//, "")}${url.search}${url.hash}`}
+                        className="text-primary"
+                      >
                         {children}
                       </a>
                     );
