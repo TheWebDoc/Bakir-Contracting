@@ -75,9 +75,6 @@ export function StAlbertKitchenRenovations() {
             <Link href="/services/countertops-backsplashes" className="font-medium text-primary underline underline-offset-4">
               Explore countertop and backsplash options
             </Link>
-            <Link href="/bathroom-renovation-st-albert" className="font-medium text-primary underline underline-offset-4">
-              Bathroom renovations in St. Albert
-            </Link>
             <Link href="/gallery" className="font-medium text-primary underline underline-offset-4">
               View renovation project photos
             </Link>

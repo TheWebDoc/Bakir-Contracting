@@ -10,7 +10,6 @@ export function SherwoodParkBathroomRenovations() {
       description="Plan a bathroom renovation in Sherwood Park with Bakir Contracting. Explore showers, vanities, tile, storage, and finishing. Request your free project estimate."
       path="/bathroom-renovations-sherwood-park"
       content={content}
-      kitchenPath="/kitchen-renovations-sherwood-park"
     />
   );
 }

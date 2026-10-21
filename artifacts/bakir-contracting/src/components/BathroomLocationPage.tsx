@@ -14,17 +14,10 @@ interface BathroomLocationPageProps {
   description: string;
   path: string;
   content: string;
-  kitchenPath: string;
 }
 
-const locations = [
-  { path: "/services/bathroom-renovations", label: "Bathroom renovations in Edmonton" },
-  { path: "/bathroom-renovation-st-albert", label: "Bathroom remodelers in St. Albert" },
-  { path: "/bathroom-renovations-sherwood-park", label: "Bathroom renovations in Sherwood Park" },
-];
-
 export function BathroomLocationPage({
-  city, heading, title, description, path, content, kitchenPath,
+  city, heading, title, description, path, content,
 }: BathroomLocationPageProps) {
   usePageMetadata({ title, description, path, image: bathroomImage });
   useEffect(() => {
@@ -62,17 +55,6 @@ export function BathroomLocationPage({
           <article className="prose prose-lg mx-auto max-w-4xl prose-headings:font-display prose-headings:text-foreground prose-p:text-muted-foreground prose-li:text-muted-foreground prose-a:text-primary prose-strong:text-foreground">
             <ReactMarkdown>{paragraphs.join("\n\n")}</ReactMarkdown>
           </article>
-          <nav aria-label="Related renovation services" className="mx-auto mt-10 max-w-4xl space-y-5 border-t border-border pt-6">
-            <h2 className="font-display text-2xl font-semibold text-foreground">Explore related renovation services</h2>
-            <ul className="flex flex-wrap gap-x-6 gap-y-3 text-primary underline underline-offset-4">
-              {locations.filter((location) => location.path !== path).map((location) => (
-                <li key={location.path}><Link href={location.path}>{location.label}</Link></li>
-              ))}
-              <li><Link href={kitchenPath}>Kitchen renovations in {city}</Link></li>
-              <li><Link href="/services/general-contracting">General contracting and home renovations</Link></li>
-              <li><Link href="/gallery">View renovation project photos</Link></li>
-            </ul>
-          </nav>
         </div>
       </section>
       <section className="bg-background py-16 md:py-20" id="quote">

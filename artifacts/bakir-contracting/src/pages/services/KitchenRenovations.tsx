@@ -65,8 +65,6 @@ export function KitchenRenovations() {
           <div className="mt-10 space-y-4">
             <h2 className="font-display text-2xl font-semibold text-foreground">Explore kitchen services and planning guides</h2>
             <ul className="space-y-3 text-primary underline underline-offset-4">
-              <li><Link href="/kitchen-renovations-sherwood-park">Kitchen renovations in Sherwood Park</Link></li>
-              <li><Link href="/kitchen-renovations-st-albert">Kitchen renovations in St. Albert</Link></li>
               <li><Link href="/services/countertops-backsplashes">Countertop and backsplash installations</Link></li>
               <li><Link href="/blog/kitchen-renovations-edmonton-planning-guide">Edmonton kitchen-renovation planning guide</Link></li>
               <li><Link href="/gallery">Renovation project photos</Link></li>

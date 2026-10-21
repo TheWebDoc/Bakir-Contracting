@@ -10,7 +10,6 @@ export function StAlbertBathroomRenovation() {
       description="Bathroom remodelers in St. Albert for ensuite, family bathroom, shower, vanity, and tile upgrades. Plan your project with Bakir Contracting. Get a free estimate."
       path="/bathroom-renovation-st-albert"
       content={content}
-      kitchenPath="/kitchen-renovations-st-albert"
     />
   );
 }

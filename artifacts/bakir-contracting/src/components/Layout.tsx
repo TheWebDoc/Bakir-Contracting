@@ -207,15 +207,18 @@ export function Layout({ children }: { children: React.ReactNode }) {
             </ul>
           </div>
 
-          <div>
+          <nav id="service-areas" aria-label="Service Areas">
             <h4 className="font-display text-lg font-medium tracking-widest uppercase mb-6 text-white border-b border-white/10 pb-2">Service Areas</h4>
             <ul className="space-y-3 text-sm text-gray-400">
-              <li>Edmonton</li>
-              <li>Sherwood Park</li>
-              <li>St. Albert</li>
-              <li>Surrounding Areas</li>
+              <li><Link href="/services/bathroom-renovations" className="hover:text-primary transition-colors">Bathroom Renovation Edmonton</Link></li>
+              <li><Link href="/bathroom-renovation-st-albert" className="hover:text-primary transition-colors">Bathroom Remodelers St. Albert</Link></li>
+              <li><Link href="/bathroom-renovations-sherwood-park" className="hover:text-primary transition-colors">Bathroom Renovation Sherwood Park</Link></li>
+              <li><Link href="/services/kitchen-renovations" className="hover:text-primary transition-colors">Kitchen Renovations Edmonton</Link></li>
+              <li><Link href="/kitchen-renovations-st-albert" className="hover:text-primary transition-colors">Kitchen Renovations St. Albert</Link></li>
+              <li><Link href="/kitchen-renovations-sherwood-park" className="hover:text-primary transition-colors">Kitchen Renovations Sherwood Park</Link></li>
             </ul>
-          </div>
+            <Link href="/contact" className="mt-6 inline-block font-medium text-primary underline underline-offset-4 hover:text-white transition-colors">Contact Us</Link>
+          </nav>
 
           <div>
             <h4 className="font-display text-lg font-medium tracking-widest uppercase mb-6 text-white border-b border-white/10 pb-2">Contact Us</h4>
@@ -237,6 +240,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
                 <span>Edmonton, Alberta<br />Sherwood Park, Alberta</span>
               </li>
             </ul>
+            <Link href="/contact" className="mt-6 inline-block font-medium text-primary underline underline-offset-4 hover:text-white transition-colors">Request a Free Quote</Link>
             <div className="mt-8">
               <img src={qualityLogo} alt="Quality Assurance" className="w-24 opacity-80" />
             </div>

@@ -10,7 +10,6 @@ export function BathroomRenovations() {
       description="Plan your bathroom renovation in Edmonton with Bakir Contracting. Explore showers, vanities, tile, storage, and practical layouts. Request a free estimate."
       path="/services/bathroom-renovations"
       content={content}
-      kitchenPath="/services/kitchen-renovations"
     />
   );
 }
