@@ -17,7 +17,7 @@ import beforeAfterKitchen from "@/assets/gallery/gallery-p-img2.webp";
 
 export function Home() {
   usePageMetadata({
-      title: "Home Renovations in Edmonton & Sherwood Park | Bakir Contracting",
+      title: "Home Renovations in Edmonton & Area | Bakir Contracting",
       description:
         "Bakir Contracting provides kitchen, bathroom, basement, and full home renovations for homeowners in Edmonton and Sherwood Park.",
       path: "/",

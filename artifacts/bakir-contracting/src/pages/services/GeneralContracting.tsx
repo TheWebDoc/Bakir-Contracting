@@ -8,7 +8,7 @@ import { usePageMetadata } from "@/lib/seo";
 
 export function GeneralContracting() {
   usePageMetadata({
-      title: "General Contracting & Basement Development | Bakir Contracting",
+      title: "General Contracting in Edmonton | Bakir Contracting",
       description:
         "Plan basement development and coordinated home renovation projects with Bakir Contracting in Edmonton and Sherwood Park.",
       path: "/services/general-contracting",
