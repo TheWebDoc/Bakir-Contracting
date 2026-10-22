@@ -68,3 +68,17 @@ mtime_ms = 1791423521782
 storage_uri = "gcs://replit-rams-assets-kirk/rams/assets/repl:fade2eab-adcb-4a44-b4cd-ba83e7b03c88/ab6aed1a-03a9-4313-bbd5-76e990d456d9/9d16d44f-4eae-424e-b38e-e93a94e2c1c5"
 storage_version_token = "1791423527655256"
 content_type = "application/octet-stream"
+
+[[outputs]]
+id = "wJmdnpXLra5BjUh9q5Gzz"
+uri = "file://generated-artifacts/bakir-contracting-netlify.zip"
+type = "unspecified"
+title = "Bakir Contracting — Netlify ZIP"
+description = "Latest site with the updated bathroom location pages, SEO changes, and footer Service Areas links. Verified ZIP with Netlify files at the root."
+logical_id = "681132e1-b746-42c9-9f9a-653ba7a1bce1"
+content_hash = "sha256:6d57c1db3b0643b7185844d474ad5b04f498a3acd84160bf32c58b478a248459"
+size = 13920544
+mtime_ms = 1792691544218
+storage_uri = "gcs://replit-rams-assets-kirk/rams/assets/repl:fade2eab-adcb-4a44-b4cd-ba83e7b03c88/681132e1-b746-42c9-9f9a-653ba7a1bce1/bf01f11a-9ce8-408a-8890-275b125c3b7c"
+storage_version_token = "1792691550404510"
+content_type = "application/octet-stream"
