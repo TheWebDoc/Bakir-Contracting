@@ -1,7 +1,7 @@
 export const bathroomRenovationSherwoodParkGuide = {
   slug: "bathroom-renovation-sherwood-park-planning-guide",
   title: "Your Guide to Planning a Bathroom Renovation in Sherwood Park (That Actually Works for You)",
-  seoTitle: "Bathroom Renovation Sherwood Park: Planning Guide | Bakir Contracting",
+  seoTitle: "Bathroom Renovation Sherwood Park Guide | Bakir Contracting",
   date: "Sep 7, 2026",
   isoDate: "2026-09-07",
   category: "Bathroom Renovations",

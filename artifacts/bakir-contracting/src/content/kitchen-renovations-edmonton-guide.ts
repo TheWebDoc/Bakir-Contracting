@@ -3,7 +3,7 @@ import body from "./kitchen-renovations-edmonton-guide.md?raw";
 export const kitchenRenovationsEdmontonGuide = {
   slug: "kitchen-renovations-edmonton-planning-guide",
   title: "Kitchen Renovations in Edmonton: Your Complete Planning Guide",
-  seoTitle: "Kitchen Renovations Edmonton | Practical Planning Guide & Remodeling",
+  seoTitle: "Kitchen Renovations Edmonton Guide | Bakir Contracting",
   metaDescription:
     "Planning a kitchen renovation in Edmonton? Bakir Contracting’s guide covers layouts, budgets, permits, and durable materials for local homes. Request your free estimate today.",
   date: "Oct 7, 2026",

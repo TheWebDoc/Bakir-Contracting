@@ -10,7 +10,7 @@ import content from "@/content/sherwood-park-kitchen-renovations.md?raw";
 
 export function SherwoodParkKitchenRenovations() {
   usePageMetadata({
-      title: "Kitchen Renovations Sherwood Park | Expert Remodeling by Bakir Contracting",
+      title: "Kitchen Renovations in Sherwood Park | Bakir Contracting",
       description:
         "Transform the heart of your home with Sherwood Park's trusted kitchen renovation experts. Bakir Contracting specializes in open-concept layouts, custom islands, and full remodels.",
       path: "/kitchen-renovations-sherwood-park",
