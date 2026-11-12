@@ -3,6 +3,7 @@ import { august2026StAlbertRenovationGuide } from "@/content/august-2026-st-albe
 import { edmontonHomeRenovationsGuide } from "@/content/edmonton-home-renovations-guide";
 import { bathroomRenovationSherwoodParkGuide } from "@/content/bathroom-renovation-sherwood-park-guide";
 import { kitchenRenovationsEdmontonGuide } from "@/content/kitchen-renovations-edmonton-guide";
+import { bathroomRenovationsEdmontonPlanningCostGuide } from "@/content/bathroom-renovations-edmonton-planning-cost-guide";
 
 export interface BlogPost {
   slug: string;
@@ -26,6 +27,7 @@ export function resolveImg(path: string | null): string | undefined {
 }
 
 export const blogPosts: BlogPost[] = [
+  bathroomRenovationsEdmontonPlanningCostGuide,
   kitchenRenovationsEdmontonGuide,
   bathroomRenovationSherwoodParkGuide,
   edmontonHomeRenovationsGuide,
