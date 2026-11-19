@@ -4,6 +4,7 @@ import { edmontonHomeRenovationsGuide } from "@/content/edmonton-home-renovation
 import { bathroomRenovationSherwoodParkGuide } from "@/content/bathroom-renovation-sherwood-park-guide";
 import { kitchenRenovationsEdmontonGuide } from "@/content/kitchen-renovations-edmonton-guide";
 import { bathroomRenovationsEdmontonPlanningCostGuide } from "@/content/bathroom-renovations-edmonton-planning-cost-guide";
+import { bathroomContractorGuideRefresh } from "@/content/bathroom-contractor-guide-refresh";
 
 export interface BlogPost {
   slug: string;
@@ -35,7 +36,9 @@ export const blogPosts: BlogPost[] = [
   ...(postsData as BlogPost[]),
 ].map((p) => ({
   ...p,
-  body: p.body.split("__BLOG_IMG__").join(IMG_BASE),
+  ...(p.slug === bathroomContractorGuideRefresh.slug ? bathroomContractorGuideRefresh : {}),
+  body: (p.slug === bathroomContractorGuideRefresh.slug ? bathroomContractorGuideRefresh.body : p.body)
+    .split("__BLOG_IMG__").join(IMG_BASE),
 }));
 
 export function getPost(slug: string): BlogPost | undefined {
