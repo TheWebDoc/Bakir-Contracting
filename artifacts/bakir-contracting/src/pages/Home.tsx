@@ -110,7 +110,7 @@ export function Home() {
               Home Renovations Built Around How You Live
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Bakir Contracting helps homeowners in Edmonton and Sherwood Park improve the spaces they use every day. From kitchens and bathrooms to finished basements and coordinated whole-home renovations, we combine thoughtful planning, trusted trades, and careful finishing to create homes that feel more functional and more like your own. We guide each project from the initial consultation and design planning through a clear estimate and budget, scheduling, coordinated construction, and the final walkthrough.
+              Bakir Contracting helps homeowners in Edmonton and Sherwood Park improve the spaces they use every day. From kitchens and bathrooms to finished basements and coordinated whole-home renovations, we combine thoughtful planning, trusted trades, and careful finishing to create homes that feel more functional and more like your own. Each project follows a defined sequence: initial consultation and design planning, a clear written estimate and budget, coordinated scheduling, construction, and a final walkthrough — so you know what is happening and what comes next at every stage.
             </p>
           </div>
 
@@ -278,7 +278,7 @@ export function Home() {
               subtitle="Coordinated Work with Ongoing Communication"
               icon={<Clock className="h-8 w-8" />}
               description="Once the project kicks off, we maintain open communication throughout. A project manager will be your primary point of contact, keeping you updated on the progress, answering questions, and addressing any concerns."
-              details="We make sure that all contractors and employees have access to your shared contact info, so they can communicate directly with you regarding their daily arrivals, work schedules, and any updates throughout the day. We encourage you to voice any concerns or questions at any point during the project. The more communication we have, the smoother the process will be."
+              details="All contractors and team members are given your shared contact information so they can reach you directly about daily arrivals, work schedules, and any updates. We encourage questions and concerns at any point — clear, frequent communication between client and crew is what keeps a project on schedule and on budget."
             />
             
             <ProcessStep 
@@ -328,7 +328,7 @@ export function Home() {
 
           <div className="max-w-4xl mx-auto prose prose-lg">
             <p className="text-muted-foreground leading-relaxed">
-              When fresh high school graduate Tariq Bakir took on a summer job as a painter for a College Pro Franchise in Sherwood Park. After a few months he was promoted as job site manager, and then eventually got offered the role of taking over the franchise at the young age of 18.
+              Tariq Bakir entered the trades straight out of high school, taking a summer painting position with a College Pro Franchise in Sherwood Park. Within a few months he was promoted to job site manager, and at 18 years old was offered the opportunity to take over the franchise entirely.
             </p>
             
             <p className="text-muted-foreground leading-relaxed mt-6">
@@ -372,12 +372,12 @@ export function Home() {
             </p>
 
             <p className="text-muted-foreground leading-relaxed mt-6">
-              Since 2015 and the inception of Bakir Contracting, Tariq has successfully serviced hundreds of client's renovations and has continually grown his level of expertise, quality, and team. The learning never stops, and Tariq strives to continue his path of excellence and mastery of the trade. We would love you to be part of our journey, and help achieve the home of your dreams without dedicated team and earnest strive for greatness. We care about each project, and appreciate each client as part of our story.
+              Since founding Bakir Contracting in 2015, Tariq has completed renovations for hundreds of clients across Edmonton and Sherwood Park, steadily expanding the team's expertise across kitchen, bathroom, basement, flooring, and finishing trades. Each completed project informs the next, and that accumulated experience is what clients draw on when they bring Bakir Contracting into their home.
             </p>
 
             <div className="bg-foreground text-white p-8 rounded-sm mt-12 text-center">
               <p className="text-lg leading-relaxed">
-                <strong className="text-primary">Bakir Contracting</strong> is Tariq's next venture, with the vision to provide quality service and workmanship, emphasizing relationship building and communication. Since 2017, we have been dedicated to delivering exceptional results, and we would be honored to collaborate on your next project!
+                <strong className="text-primary">Bakir Contracting</strong> was built on the principle that quality workmanship and honest communication should come together in every project. Operating since 2015 out of Sherwood Park, the company serves Edmonton and the surrounding area with residential renovation services spanning kitchens, bathrooms, basements, flooring, tile, drywall, trim, and painting — coordinated through a single point of contact from first estimate to final walkthrough.
               </p>
             </div>
           </div>

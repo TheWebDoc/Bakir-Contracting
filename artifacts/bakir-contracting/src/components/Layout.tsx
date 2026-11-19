@@ -185,7 +185,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
               <img src={logo} alt="Bakir Contracting Logo" className="w-40" />
             </div>
             <p className="text-gray-400 text-sm leading-relaxed max-w-sm">
-              Edmonton's trusted choice for premium residential renovations. We deliver flawless craftsmanship with an uncompromising attention to detail.
+              Edmonton's trusted choice for premium residential renovations, serving Edmonton, Sherwood Park, and St. Albert. Bakir Contracting delivers hardwood flooring, kitchen and bathroom renovations, drywall, finishing carpentry, and painting with close attention to detail on every project.
             </p>
             <ul className="space-y-3 text-sm text-gray-400">
               <li><Link href="/gallery" className="hover:text-primary transition-colors">Gallery</Link></li>
