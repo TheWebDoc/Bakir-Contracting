@@ -5,6 +5,7 @@ import { bathroomRenovationSherwoodParkGuide } from "@/content/bathroom-renovati
 import { kitchenRenovationsEdmontonGuide } from "@/content/kitchen-renovations-edmonton-guide";
 import { bathroomRenovationsEdmontonPlanningCostGuide } from "@/content/bathroom-renovations-edmonton-planning-cost-guide";
 import { bathroomContractorGuideRefresh } from "@/content/bathroom-contractor-guide-refresh";
+import { customTileShowersSherwoodPark } from "@/content/custom-tile-showers-sherwood-park";
 
 export interface BlogPost {
   slug: string;
@@ -28,6 +29,7 @@ export function resolveImg(path: string | null): string | undefined {
 }
 
 export const blogPosts: BlogPost[] = [
+  customTileShowersSherwoodPark,
   bathroomRenovationsEdmontonPlanningCostGuide,
   kitchenRenovationsEdmontonGuide,
   bathroomRenovationSherwoodParkGuide,
