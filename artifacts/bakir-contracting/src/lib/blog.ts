@@ -6,6 +6,9 @@ import { kitchenRenovationsEdmontonGuide } from "@/content/kitchen-renovations-e
 import { bathroomRenovationsEdmontonPlanningCostGuide } from "@/content/bathroom-renovations-edmonton-planning-cost-guide";
 import { bathroomContractorGuideRefresh } from "@/content/bathroom-contractor-guide-refresh";
 import { customTileShowersSherwoodPark } from "@/content/custom-tile-showers-sherwood-park";
+import { kitchenRenovationCostEdmonton } from "@/content/kitchen-renovation-cost-edmonton";
+import { whatToExpectBathroomRenovationEdmonton } from "@/content/what-to-expect-bathroom-renovation-edmonton";
+import { countertopsBacksplashesGuideEdmonton } from "@/content/countertops-backsplashes-guide-edmonton";
 
 export interface BlogPost {
   slug: string;
@@ -29,6 +32,9 @@ export function resolveImg(path: string | null): string | undefined {
 }
 
 export const blogPosts: BlogPost[] = [
+  kitchenRenovationCostEdmonton,
+  whatToExpectBathroomRenovationEdmonton,
+  countertopsBacksplashesGuideEdmonton,
   customTileShowersSherwoodPark,
   bathroomRenovationsEdmontonPlanningCostGuide,
   kitchenRenovationsEdmontonGuide,
