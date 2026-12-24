@@ -1,3 +1,4 @@
+import seoHubPosts from "@/content/seo-hub-posts.json";
 import postsData from "@/content/blog-posts.json";
 import { august2026StAlbertRenovationGuide } from "@/content/august-2026-st-albert-renovation-guide";
 import { edmontonHomeRenovationsGuide } from "@/content/edmonton-home-renovations-guide";
@@ -32,6 +33,7 @@ export function resolveImg(path: string | null): string | undefined {
 }
 
 export const blogPosts: BlogPost[] = [
+  ...(seoHubPosts as BlogPost[]),
   kitchenRenovationCostEdmonton,
   whatToExpectBathroomRenovationEdmonton,
   countertopsBacksplashesGuideEdmonton,
